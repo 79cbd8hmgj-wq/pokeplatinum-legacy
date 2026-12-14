@@ -1,0 +1,2551 @@
+{
+  "captured": "2026-12-14",
+  "baseline": "76bbdbb8473431687a215d549f6f0a5c4e9ea8bf",
+  "baseline_tree": "d2790502b49aaa16bfefa7d428fa9d963a942532",
+  "scope": "GitHub metadata and immutable SHA pointers; not independent backup of all Git objects, nor proof of merge preservation",
+  "counts": {
+    "branches": 119,
+    "historical_branches": 118,
+    "pull_requests": 114,
+    "merged": 91,
+    "closed_unmerged": 19,
+    "open": 4
+  },
+  "branches": [
+    {
+      "name": "audit/io-status-3d-palette-ownership",
+      "sha": "7afb610f8f858a85d955a1176cfe682d26ee7b26",
+      "protected": false
+    },
+    {
+      "name": "audit/io-status-3d-renderer-feasibility",
+      "sha": "abe2f4e10dd458032d864a9153edddd214c2bb6f",
+      "protected": false
+    },
+    {
+      "name": "audit/io-status-atlas-write-ranges",
+      "sha": "80c03661a379b4cae43c0e7f8bea6e7769434dea",
+      "protected": false
+    },
+    {
+      "name": "audit/io-status-palette-free-render-decision",
+      "sha": "10c8610094a66ba9bb1eff979f11eb4dc4859004",
+      "protected": false
+    },
+    {
+      "name": "audit/overhaul-integrity",
+      "sha": "89867d0e0333890f7f79bbf9a812cbf23d2eb447",
+      "protected": false
+    },
+    {
+      "name": "audit/post-pass-b-recovery-integrity",
+      "sha": "65d95c6d6d3ef4250ef5fac2c8926b0874822d6e",
+      "protected": false
+    },
+    {
+      "name": "audit/visual-implementation-ledger-20261009",
+      "sha": "6a954bab4c021ea26c2307bedc001cb345d1df30",
+      "protected": false
+    },
+    {
+      "name": "chatgpt/lane-a-curation",
+      "sha": "4d8ff4ebf56e62f7cb1d3a6e052c65bd6ba39cf0",
+      "protected": false
+    },
+    {
+      "name": "ci/upload-built-roms",
+      "sha": "a5e2c943e154fb556c5dbaa70aec7ec3893a7744",
+      "protected": false
+    },
+    {
+      "name": "claude/b1-opal-cinematic-battle-qac6nr",
+      "sha": "19083e3858dff46d05996df09b8e2603087b4b03",
+      "protected": false
+    },
+    {
+      "name": "claude/b3-pmd-red-status-overlay-mczdhs",
+      "sha": "b1ae9dc320844ee8bc203d6dd921cfd226e56969",
+      "protected": false
+    },
+    {
+      "name": "claude/b4-crystal-yellow-donor-pass",
+      "sha": "27213aa71769ebfba77f85f59651138bebe83b32",
+      "protected": false
+    },
+    {
+      "name": "claude/c1-move-rebalance-implementation-4l7umd",
+      "sha": "fc1ba55027c916f17dc73bc7559c83eb1d814fa0",
+      "protected": false
+    },
+    {
+      "name": "claude/c2-mechanics-implementation-1vq21j",
+      "sha": "eca378d3dd567fe1055d98de77368a859cb7da57",
+      "protected": false
+    },
+    {
+      "name": "claude/chooser-exit-mystery-egg-g6auyd",
+      "sha": "4dfc7d258c431f008b7fb0fc4d5e0843ccc290f4",
+      "protected": false
+    },
+    {
+      "name": "claude/donor-selection-framework",
+      "sha": "a2b146b4a5ce46d7105eb8991904e8af05d3446d",
+      "protected": false
+    },
+    {
+      "name": "claude/donor-selection-framework-5w0q9e",
+      "sha": "9f49f3cce91c59af274c73692ea8fe4544acb225",
+      "protected": false
+    },
+    {
+      "name": "claude/donor-selection-framework-ta4uaq",
+      "sha": "d88033e4a605fdeb40c595d43c08ffe7c4998259",
+      "protected": false
+    },
+    {
+      "name": "claude/ds-cross-donor-synthesis-rp5gc0",
+      "sha": "84a0e964be51d843a22cb336a7f7aaa4e52a20cc",
+      "protected": false
+    },
+    {
+      "name": "claude/ds-evidence-closure-015qdm",
+      "sha": "3cfd2fa8ad5a28e76d694b38a9b15c2d00d363f3",
+      "protected": false
+    },
+    {
+      "name": "claude/eterna-forest-location-card-z9pcd4",
+      "sha": "f2beaaaf51dd4b9850357e876c3aea1e57b93e57",
+      "protected": false
+    },
+    {
+      "name": "claude/evolution-overhaul-wotzl1",
+      "sha": "4607a8a7cdeecda3cf826dc63c435fdd41894f4c",
+      "protected": false
+    },
+    {
+      "name": "claude/firered-seed-formalization-e4ufrb",
+      "sha": "b1b96dc38dff6eaf76dd58c34ea3730879af1e0e",
+      "protected": false
+    },
+    {
+      "name": "claude/forest-foliage-feasibility-3e06eo",
+      "sha": "9947db30df2a0c43039859298376de997b0a82d5",
+      "protected": false
+    },
+    {
+      "name": "claude/g7-5-global-windows-m6zel6",
+      "sha": "0a8379f183745a34678276f062105ffcdfd4c52b",
+      "protected": false
+    },
+    {
+      "name": "claude/g7-6-overworld-atmosphere-1aih7r",
+      "sha": "5f6f3e02548b8d7cb1839f98dcab16865b2cef7f",
+      "protected": false
+    },
+    {
+      "name": "claude/g7-7-final-cohesion-sue0rz",
+      "sha": "963c41a0a33e890a919e78300e1802b49e92f6ca",
+      "protected": false
+    },
+    {
+      "name": "claude/gba-gbc-cross-gen-synthesis-xxods7",
+      "sha": "74c1fac28add590e5b7da92ccfaa117d7f3fc812",
+      "protected": false
+    },
+    {
+      "name": "claude/io-pal-cycle-water-pilot-uno3qw",
+      "sha": "fe1cdbde4cefd44d35a08b1fbaab1fd2675e9ab2",
+      "protected": false
+    },
+    {
+      "name": "claude/io-preview-sinnoh-expansion-hhdsss",
+      "sha": "dad7bb6de2a95720cc0785e08121ec3946d07129",
+      "protected": false
+    },
+    {
+      "name": "claude/io-status-composite-preflight-o65loy",
+      "sha": "6b5b2d68e86ab402eba87fb037d90e6a94bf9937",
+      "protected": false
+    },
+    {
+      "name": "claude/io-status-investigation-cysfxz",
+      "sha": "2e99e8a7ac9923df3d15b01405dee90a067ee782",
+      "protected": false
+    },
+    {
+      "name": "claude/lane-b-decode-recovery-v42wak",
+      "sha": "dee77f90f82238ec711fb2cb5feb5292bc941979",
+      "protected": false
+    },
+    {
+      "name": "claude/mystery-egg-chooser-blocker-ts8ik0",
+      "sha": "df117db32484861a2a6704699266133b9e635a6c",
+      "protected": false
+    },
+    {
+      "name": "claude/mystery-egg-runtime-fixes-jwjnx1",
+      "sha": "8ded5668d1eba0bd0a105675e9e17e346a617bb9",
+      "protected": false
+    },
+    {
+      "name": "claude/mystery-egg-starter-simplify-cmm9ss",
+      "sha": "c2b7e02ceed57a272b7bddb24a74cc657f2650b4",
+      "protected": false
+    },
+    {
+      "name": "claude/opal-v02-forest-audit-l03pt9",
+      "sha": "104b1092832b2b46c3ad773a4417344ef01bcc65",
+      "protected": false
+    },
+    {
+      "name": "claude/platinum-availability-impl-c651fe",
+      "sha": "d80b4a2790fe30bf3aa4da2104fa9ccb01afc566",
+      "protected": false
+    },
+    {
+      "name": "claude/platinum-breeding-2-t9m9o2",
+      "sha": "d423e96fa3b3ef64f4c1864d575d9142831e5dc1",
+      "protected": false
+    },
+    {
+      "name": "claude/platinum-exp-economy-overhaul-l8sxwp",
+      "sha": "997fe2932d5717be8121c0654afa5ecad6ddbeae",
+      "protected": false
+    },
+    {
+      "name": "claude/platinum-final-integration-qa-ndhuc4",
+      "sha": "41800889237f7e0ea4f755b1433aa7c9b9dff024",
+      "protected": false
+    },
+    {
+      "name": "claude/platinum-frontier-postgame-7afa9h",
+      "sha": "f6be63c6ae86ecf4555b63aa9aace1bca2ef59e5",
+      "protected": false
+    },
+    {
+      "name": "claude/platinum-lane-a-p1-review-5lk63t",
+      "sha": "fefddf90db98bac5f8c1cdba4b23d403d6553066",
+      "protected": false
+    },
+    {
+      "name": "claude/platinum-legendary-events-vfuov1",
+      "sha": "4fc78bfae54b116aaf4f1528802b02f1c7f407a5",
+      "protected": false
+    },
+    {
+      "name": "claude/platinum-mystery-egg-starter-fsjcgi",
+      "sha": "66a1f3b6f767ffaac5057f9d1242da5c4130e227",
+      "protected": false
+    },
+    {
+      "name": "claude/platinum-pokeball-overhaul-qf25mf",
+      "sha": "965eecd80e53f6e0cc662ac065aa08beedc132ff",
+      "protected": false
+    },
+    {
+      "name": "claude/platinum-trainer-overhaul-3guoip",
+      "sha": "82d5fb2623b2ff30ffd3d3da563e57bb10ba0d38",
+      "protected": false
+    },
+    {
+      "name": "claude/pokemon-opal-av1-battle-npmglk",
+      "sha": "2e697dfd27ac26204009b7152721b1527d4ce613",
+      "protected": false
+    },
+    {
+      "name": "claude/pokemon-opal-b2-b8-wk9p4f",
+      "sha": "48095e86cfde917e210ad9736ce305a387e0ccf3",
+      "protected": false
+    },
+    {
+      "name": "claude/pokemon-opal-b9-t63961",
+      "sha": "12aa97eb05aefd5c490ad4560e3e0bab08a08d32",
+      "protected": false
+    },
+    {
+      "name": "claude/pokemon-opal-dau1-unlock-hz2m5f",
+      "sha": "38bd426e835c651d96d421ea9d775bfcaaf94ade",
+      "protected": false
+    },
+    {
+      "name": "claude/pokemon-opal-dau2-kjst3j",
+      "sha": "8abed71bad856e75e540c4dce4230bc9068d4dee",
+      "protected": false
+    },
+    {
+      "name": "claude/pokemon-opal-env-animations-ycztwy",
+      "sha": "4764288b7c0a86052c3899f1d2afe768758db370",
+      "protected": false
+    },
+    {
+      "name": "claude/ranger-renderer-investigation-pskz0j",
+      "sha": "020d01e359398868566f3803a694c5e9aeedcc3a",
+      "protected": false
+    },
+    {
+      "name": "claude/starter-state-refactor-tb6v2x",
+      "sha": "267e83652a066a3b767d3f6bcfae1f6a53370460",
+      "protected": false
+    },
+    {
+      "name": "claude/trainer-sprite-pilot",
+      "sha": "f67280e207cfc92beb4054f46f69fd48e13ffc48",
+      "protected": false
+    },
+    {
+      "name": "claude/visual-g7-core-menus-scr776",
+      "sha": "f90a7ff43ff96d9c7c5cc853af5044ac454435f9",
+      "protected": false
+    },
+    {
+      "name": "claude/visual-g7-modern-ds-remaster-mh15sl",
+      "sha": "f61538b460929a8bd892278cfdff45dd29f331b2",
+      "protected": false
+    },
+    {
+      "name": "codex/design-availability-architecture-for-pokemon-platinum",
+      "sha": "8f671b5d6c41b9e7617c384492cce179ffe919c3",
+      "protected": false
+    },
+    {
+      "name": "design/mo1-bag-2026-overhaul",
+      "sha": "e8ba1f20c72fdf0ecf4f17cf4b3e735fb6c7835a",
+      "protected": false
+    },
+    {
+      "name": "design/mystery-egg-starter",
+      "sha": "0844b25b64f14212da90ddf4e8ef27caa6c55e75",
+      "protected": false
+    },
+    {
+      "name": "design/pass-h-modern-ds-remaster",
+      "sha": "850dc820ba5088b186e1a9db197b3c182c38184d",
+      "protected": false
+    },
+    {
+      "name": "diag/d8-backend-c-rng-only",
+      "sha": "b7bc11a3f9bc4a7f0a77509edb05c14a454a8ce5",
+      "protected": false
+    },
+    {
+      "name": "diag/d8-backend-d-mystery-var",
+      "sha": "24efff7236f90c153e27f8814444b77134a928a4",
+      "protected": false
+    },
+    {
+      "name": "diag/d8-full-vanilla-control-b",
+      "sha": "2c411165e0c656b142f429a901839ca696b80406",
+      "protected": false
+    },
+    {
+      "name": "diag/d8-vanilla-chooser-a",
+      "sha": "3447797dcc822e4d837ae44bf8289b68b57ac5aa",
+      "protected": false
+    },
+    {
+      "name": "docs/g7-claude-execution-protocol",
+      "sha": "db487156138755e211fe26372d9cc768a10b76c8",
+      "protected": false
+    },
+    {
+      "name": "docs/g7-modern-ds-remaster",
+      "sha": "a2d95e1dae21ac2cffdbb06f10a7afb167803b0c",
+      "protected": false
+    },
+    {
+      "name": "docs/g7-next-section-g7-5",
+      "sha": "cb82c50725fbb4f82e8853f25bec26f8f623d304",
+      "protected": false
+    },
+    {
+      "name": "docs/g7-next-section-g7-6",
+      "sha": "d982d22f5fb61b529a918ae0b2307358e68fd02e",
+      "protected": false
+    },
+    {
+      "name": "docs/g7-section-session-protocol",
+      "sha": "3e50f60b35fd9fe9c42d8ace32f828dcbb342d30",
+      "protected": false
+    },
+    {
+      "name": "docs/mo1-bag-redesign-spec-20261009",
+      "sha": "959bdda8046a18f1891cbb196995504e5451ebb9",
+      "protected": false
+    },
+    {
+      "name": "docs/opal-visual-donor-roadmap-20261009",
+      "sha": "d806f238f94912d6b1f76ed3b4ebac1c8df3d291",
+      "protected": false
+    },
+    {
+      "name": "docs/pass-b-integrity-recovery",
+      "sha": "76bd8bf6a76f792f2b47a8d6a7a539c9c89f0b90",
+      "protected": false
+    },
+    {
+      "name": "docs/ui01a-pokedex-contract",
+      "sha": "dbde25c1fd46e9f01e17be20ee82d8eaa74fa225",
+      "protected": false
+    },
+    {
+      "name": "feat/b1-opal-cinematic-battle-foundation",
+      "sha": "48095e86cfde917e210ad9736ce305a387e0ccf3",
+      "protected": false
+    },
+    {
+      "name": "feat/io-card-solaceon-news",
+      "sha": "285e8434b1bbacde3dc64131ab3f51927086ed9f",
+      "protected": false
+    },
+    {
+      "name": "feat/io-pal-cycle-s2d-terrains",
+      "sha": "a99c02536a640a40de5fd79defa3c512da5c2a23",
+      "protected": false
+    },
+    {
+      "name": "feat/mo1-bag-v3-asset-pipeline",
+      "sha": "300d55dda37718539a4095b9df8afdae8a40fe3b",
+      "protected": false
+    },
+    {
+      "name": "feat/opal-b9-prototype-gates",
+      "sha": "d9d6f16d9dc038f04f5c54a5fe176f901fd525ef",
+      "protected": false
+    },
+    {
+      "name": "feature/ds-donor-asset-framework",
+      "sha": "410efd6c25a56a0b47ab5563630028f33083d56c",
+      "protected": false
+    },
+    {
+      "name": "feature/io-status-confusion-overlay",
+      "sha": "f4b1fd81a0adcb97871f04113e77888978bd86fe",
+      "protected": false
+    },
+    {
+      "name": "fix/d8-hardened-script-backend",
+      "sha": "2c5e745cf5e68fefd9e77a73299501bab9f02ca6",
+      "protected": false
+    },
+    {
+      "name": "fix/d8-native-script-backend",
+      "sha": "254296e6e8e2bf62dc30c4745e0570a269b00e02",
+      "protected": false
+    },
+    {
+      "name": "fix/d8-script-native-starter",
+      "sha": "996e0570c06659d5ffef854e95239ce8478122d4",
+      "protected": false
+    },
+    {
+      "name": "fix/ds-donor-framework-carry-forward",
+      "sha": "98b550a1fe7b6da6d317d753f6fa4cf10bb94dec",
+      "protected": false
+    },
+    {
+      "name": "fix/g7-5-all-frame-indicator-contrast",
+      "sha": "7a449310a06905a7e39e87e81e50450b6162aa8b",
+      "protected": false
+    },
+    {
+      "name": "fix/g7-5-frame-indicator-contrast",
+      "sha": "1b5619f96388efbcc79607eb43e61996e8b37749",
+      "protected": false
+    },
+    {
+      "name": "fix/g7-validator-historical-closure-scope",
+      "sha": "a9064cd685d151b96a0ac213b585bd9f5bc5717b",
+      "protected": false
+    },
+    {
+      "name": "fix/pass-b-gen1-light-enrichment",
+      "sha": "7e24b5e7f1b6c31ff46cb8bdead9bc0f1e05fad2",
+      "protected": false
+    },
+    {
+      "name": "fix/pass-b-role-repair-recovery",
+      "sha": "758c64136e3bc7b2a992f61144087f88712b98e1",
+      "protected": false
+    },
+    {
+      "name": "fix/pokeball-early-distribution",
+      "sha": "fa8a7b3186479a5254eaa9d3424f1c81f5db0266",
+      "protected": false
+    },
+    {
+      "name": "fix/pokeball-progression-clean",
+      "sha": "1cbd6af3ff5b3d9dfc5489a01fbd31ef9f511a03",
+      "protected": false
+    },
+    {
+      "name": "fix/pokeball-shop-progression",
+      "sha": "f41093a6f4ac46315031ef3056ee2eb72eeccc9f",
+      "protected": false
+    },
+    {
+      "name": "fix/post-recovery-static-validation",
+      "sha": "8cd84bde319b59b137a61ef0c3ee7a41084fcbb6",
+      "protected": false
+    },
+    {
+      "name": "fix/restore-ds-donor-inventory",
+      "sha": "652ab0978a7045c02811517163ea3dd7d22c345c",
+      "protected": false
+    },
+    {
+      "name": "main",
+      "sha": "76bbdbb8473431687a215d549f6f0a5c4e9ea8bf",
+      "protected": false
+    },
+    {
+      "name": "mining/gba-gbc-b1-emerald",
+      "sha": "4c0c75247dd5f7db5f6a892a28d6c3484d607222",
+      "protected": false
+    },
+    {
+      "name": "opal-revival",
+      "sha": "76bbdbb8473431687a215d549f6f0a5c4e9ea8bf",
+      "protected": false
+    },
+    {
+      "name": "overhaul/c1-existing-moves-impl",
+      "sha": "49bd8c09f0a5a3590601ae4e4a17c989352c6c58",
+      "protected": false
+    },
+    {
+      "name": "overhaul/c2-5e-created-moves",
+      "sha": "f44e7d549885931d843ac37a908cf70cfa809bd1",
+      "protected": false
+    },
+    {
+      "name": "overhaul/c3h-ledger-archive",
+      "sha": "0ffce4174ce9ff91bba339960df8406fb5ce4f52",
+      "protected": false
+    },
+    {
+      "name": "overhaul/c3h-species-compat",
+      "sha": "ef671fadf315081a89786be6fbb5a70412e9045d",
+      "protected": false
+    },
+    {
+      "name": "overhaul/canonical-docs",
+      "sha": "19df879a02ed05f12a1055f18c565efe5f0bef3b",
+      "protected": false
+    },
+    {
+      "name": "platinum-created-moves-c25e",
+      "sha": "6cf36d2eb1fafa2566349442a393e1e5f34bee8a",
+      "protected": false
+    },
+    {
+      "name": "platinum-overhaul-c25e-created-moves",
+      "sha": "a05391c0f9e4f6662a47c0182b92158d22dc5ab5",
+      "protected": false
+    },
+    {
+      "name": "prep/io-card-solaceon-preflight",
+      "sha": "a5754d67f8e387d2dbb4fe8100a04def474146e7",
+      "protected": false
+    },
+    {
+      "name": "prep/io-fol-sheets-bounded-pilot",
+      "sha": "4d4b66f9c8b1eb77891f5cf99df01b3b0a4305e7",
+      "protected": false
+    },
+    {
+      "name": "prep/io-pal-cycle-preflight",
+      "sha": "d23cb0840ec90c518c297236f9e3c4c96f9f78fd",
+      "protected": false
+    },
+    {
+      "name": "prep/io-status-composite-preflight",
+      "sha": "baa5490265e69e0fc9cadd12ffce77e5447b3292",
+      "protected": false
+    },
+    {
+      "name": "qa/post-recovery-master-validation",
+      "sha": "ed5e8b4eaf91ae4e8d78d91e3c83e46fab4ca21f",
+      "protected": false
+    },
+    {
+      "name": "rescue/ds-donor-framework-unique-files",
+      "sha": "ebc7adb61ca067b56ef6db40f49f83035adca940",
+      "protected": false
+    },
+    {
+      "name": "setup/gba-gbc-mining-seed",
+      "sha": "d3c46b5e3136c43bf390b83b56d917304c924b4f",
+      "protected": false
+    },
+    {
+      "name": "visual-overhaul-g2a",
+      "sha": "6cd7ae1e8919ffee3534e1dd0794656940f6bcb4",
+      "protected": false
+    },
+    {
+      "name": "visual/av3-party-focus-20261009",
+      "sha": "8578a52f048935931e8c56e0423a34430eff7ab5",
+      "protected": false
+    },
+    {
+      "name": "visual/av3-start-bag-focus-20261009",
+      "sha": "526d3dd6a36c389cb2ff39d8e19c5960e8720d80",
+      "protected": false
+    },
+    {
+      "name": "visual/av3c-menu-entrance-20261009",
+      "sha": "35553fcbee9e072c5c11d24398e33a85e1de9de9",
+      "protected": false
+    },
+    {
+      "name": "visual/gba-gbc-b1_5-env-parity-closure",
+      "sha": "b19eecc5658f9ccf268960b70220383f522bd42e",
+      "protected": false
+    },
+    {
+      "name": "visual/gba-gbc-b1-emerald-seed-formalization",
+      "sha": "5fe77c61d00aa6d9f88659e2ac9f3c641a02fd11",
+      "protected": false
+    }
+  ],
+  "pull_requests": [
+    {
+      "number": 1,
+      "title": "Add Platinum overhaul custom move plumbing",
+      "state": "closed",
+      "draft": false,
+      "merged_at": null,
+      "merge_commit_sha": "2d5749df8cf83b876f863de1d9a87a4a58e4e2c4",
+      "head": {
+        "ref": "platinum-created-moves-c25e",
+        "sha": "6cf36d2eb1fafa2566349442a393e1e5f34bee8a"
+      },
+      "base": {
+        "ref": "main",
+        "sha": "0fee7dc526f3220dc6a3b58986415446423f83de"
+      },
+      "url": "https://github.com/79cbd8hmgj-wq/pokeplatinum-legacy/pull/1"
+    },
+    {
+      "number": 2,
+      "title": "Implement Platinum overhaul custom move plumbing",
+      "state": "closed",
+      "draft": true,
+      "merged_at": null,
+      "merge_commit_sha": "b9016bf3f7b8dee2134a6d4ce768c5197ecf6aac",
+      "head": {
+        "ref": "platinum-overhaul-c25e-created-moves",
+        "sha": "a05391c0f9e4f6662a47c0182b92158d22dc5ab5"
+      },
+      "base": {
+        "ref": "main",
+        "sha": "0fee7dc526f3220dc6a3b58986415446423f83de"
+      },
+      "url": "https://github.com/79cbd8hmgj-wq/pokeplatinum-legacy/pull/2"
+    },
+    {
+      "number": 3,
+      "title": "Implement Platinum overhaul custom moves",
+      "state": "closed",
+      "draft": false,
+      "merged_at": "2026-09-05T17:32:39Z",
+      "merge_commit_sha": "071b8c7976801e64af5296f30b7437d7da2d8632",
+      "head": {
+        "ref": "overhaul/c2-5e-created-moves",
+        "sha": "f44e7d549885931d843ac37a908cf70cfa809bd1"
+      },
+      "base": {
+        "ref": "main",
+        "sha": "0fee7dc526f3220dc6a3b58986415446423f83de"
+      },
+      "url": "https://github.com/79cbd8hmgj-wq/pokeplatinum-legacy/pull/3"
+    },
+    {
+      "number": 4,
+      "title": "Apply C3H species and TM compatibility overhaul",
+      "state": "closed",
+      "draft": false,
+      "merged_at": "2026-09-05T22:09:01Z",
+      "merge_commit_sha": "8a74452654e1552b78bfb329afcb351a2caec5cf",
+      "head": {
+        "ref": "overhaul/c3h-species-compat",
+        "sha": "56262fdc6b21deeccf94f9929537ca2cbe1e6c71"
+      },
+      "base": {
+        "ref": "main",
+        "sha": "071b8c7976801e64af5296f30b7437d7da2d8632"
+      },
+      "url": "https://github.com/79cbd8hmgj-wq/pokeplatinum-legacy/pull/4"
+    },
+    {
+      "number": 5,
+      "title": "Apply C3H species repairs and TM compatibility",
+      "state": "closed",
+      "draft": false,
+      "merged_at": null,
+      "merge_commit_sha": "04cf461180a684543ef9720045242b70670eabcd",
+      "head": {
+        "ref": "overhaul/c3h-species-compat",
+        "sha": "6ce6c683ca4017662110d84116df088fa694e06b"
+      },
+      "base": {
+        "ref": "main",
+        "sha": "8a74452654e1552b78bfb329afcb351a2caec5cf"
+      },
+      "url": "https://github.com/79cbd8hmgj-wq/pokeplatinum-legacy/pull/5"
+    },
+    {
+      "number": 6,
+      "title": "Apply C3H species repairs and TM compatibility",
+      "state": "closed",
+      "draft": false,
+      "merged_at": null,
+      "merge_commit_sha": "fc842e79d66aa9150298a38cf516318d5c08ac66",
+      "head": {
+        "ref": "overhaul/c3h-species-compat",
+        "sha": "ef671fadf315081a89786be6fbb5a70412e9045d"
+      },
+      "base": {
+        "ref": "main",
+        "sha": "8a74452654e1552b78bfb329afcb351a2caec5cf"
+      },
+      "url": "https://github.com/79cbd8hmgj-wq/pokeplatinum-legacy/pull/6"
+    },
+    {
+      "number": 7,
+      "title": "Archive original C3H guarded ledgers",
+      "state": "closed",
+      "draft": false,
+      "merged_at": null,
+      "merge_commit_sha": "7e428d48fe61657611409124f1cd4f81f0656156",
+      "head": {
+        "ref": "overhaul/c3h-ledger-archive",
+        "sha": "0ffce4174ce9ff91bba339960df8406fb5ce4f52"
+      },
+      "base": {
+        "ref": "main",
+        "sha": "8a74452654e1552b78bfb329afcb351a2caec5cf"
+      },
+      "url": "https://github.com/79cbd8hmgj-wq/pokeplatinum-legacy/pull/7"
+    },
+    {
+      "number": 8,
+      "title": "Overhaul: establish canonical plan, specs, status, and manifests",
+      "state": "closed",
+      "draft": false,
+      "merged_at": "2026-09-13T21:46:08Z",
+      "merge_commit_sha": "984ee88e7e2130a61242fe68058523da09aa62e5",
+      "head": {
+        "ref": "overhaul/canonical-docs",
+        "sha": "19df879a02ed05f12a1055f18c565efe5f0bef3b"
+      },
+      "base": {
+        "ref": "main",
+        "sha": "8a74452654e1552b78bfb329afcb351a2caec5cf"
+      },
+      "url": "https://github.com/79cbd8hmgj-wq/pokeplatinum-legacy/pull/8"
+    },
+    {
+      "number": 9,
+      "title": "Add AVAILABILITY_ARCHITECTURE.md: Pokémon Platinum Overhaul availability plan",
+      "state": "closed",
+      "draft": false,
+      "merged_at": "2026-09-13T21:46:35Z",
+      "merge_commit_sha": "cb420c0d803834bf12c70bb39fbaa8b9f6277e1a",
+      "head": {
+        "ref": "codex/design-availability-architecture-for-pokemon-platinum",
+        "sha": "8f671b5d6c41b9e7617c384492cce179ffe919c3"
+      },
+      "base": {
+        "ref": "main",
+        "sha": "8a74452654e1552b78bfb329afcb351a2caec5cf"
+      },
+      "url": "https://github.com/79cbd8hmgj-wq/pokeplatinum-legacy/pull/9"
+    },
+    {
+      "number": 10,
+      "title": "Availability: add family/zone/wild/special manifests, validators, apply + diff tooling",
+      "state": "closed",
+      "draft": false,
+      "merged_at": "2026-10-01T18:39:21Z",
+      "merge_commit_sha": "f89dfc792efe5955acac89e07c866e9f98f6aa4a",
+      "head": {
+        "ref": "claude/platinum-availability-impl-c651fe",
+        "sha": "420b4793e19f858c23951fd888861da1039b92e6"
+      },
+      "base": {
+        "ref": "main",
+        "sha": "ecf6ca6f257b8bbc659aae2dcf431ba2de581b2d"
+      },
+      "url": "https://github.com/79cbd8hmgj-wq/pokeplatinum-legacy/pull/10"
+    },
+    {
+      "number": 11,
+      "title": "Special acquisition: resolve the 28 deferred nonlegendary families",
+      "state": "closed",
+      "draft": false,
+      "merged_at": "2026-10-02T00:23:14Z",
+      "merge_commit_sha": "67af26fb3f118a1a010359540115ca39a6e7e9d7",
+      "head": {
+        "ref": "claude/platinum-availability-impl-c651fe",
+        "sha": "d80b4a2790fe30bf3aa4da2104fa9ccb01afc566"
+      },
+      "base": {
+        "ref": "main",
+        "sha": "533a29c0158bf4de62f19c8a288c03a9bf3674be"
+      },
+      "url": "https://github.com/79cbd8hmgj-wq/pokeplatinum-legacy/pull/11"
+    },
+    {
+      "number": 12,
+      "title": "Visual overhaul Pass G foundation through G5",
+      "state": "closed",
+      "draft": false,
+      "merged_at": "2026-10-02T16:33:29Z",
+      "merge_commit_sha": "9034963728913416f2968b56f7dab8ac61b19c07",
+      "head": {
+        "ref": "visual-overhaul-g2a",
+        "sha": "6cd7ae1e8919ffee3534e1dd0794656940f6bcb4"
+      },
+      "base": {
+        "ref": "main",
+        "sha": "67af26fb3f118a1a010359540115ca39a6e7e9d7"
+      },
+      "url": "https://github.com/79cbd8hmgj-wq/pokeplatinum-legacy/pull/12"
+    },
+    {
+      "number": 13,
+      "title": "Implement locked C1 82-move rebalance",
+      "state": "closed",
+      "draft": false,
+      "merged_at": "2026-10-02T17:19:47Z",
+      "merge_commit_sha": "e13b728fbe4f05ad137f143be11dd7eb71bf5d46",
+      "head": {
+        "ref": "claude/c1-move-rebalance-implementation-4l7umd",
+        "sha": "fc1ba55027c916f17dc73bc7559c83eb1d814fa0"
+      },
+      "base": {
+        "ref": "main",
+        "sha": "9034963728913416f2968b56f7dab8ac61b19c07"
+      },
+      "url": "https://github.com/79cbd8hmgj-wq/pokeplatinum-legacy/pull/13"
+    },
+    {
+      "number": 14,
+      "title": "Implement locked C2 TM/HM mechanics",
+      "state": "closed",
+      "draft": false,
+      "merged_at": "2026-10-02T17:52:55Z",
+      "merge_commit_sha": "3b7b843e78ae3afcbd64c475816bfd4f3e83dc79",
+      "head": {
+        "ref": "claude/c2-mechanics-implementation-1vq21j",
+        "sha": "eca378d3dd567fe1055d98de77368a859cb7da57"
+      },
+      "base": {
+        "ref": "main",
+        "sha": "e13b728fbe4f05ad137f143be11dd7eb71bf5d46"
+      },
+      "url": "https://github.com/79cbd8hmgj-wq/pokeplatinum-legacy/pull/14"
+    },
+    {
+      "number": 15,
+      "title": "Implement locked Pass A evolution overhaul",
+      "state": "closed",
+      "draft": false,
+      "merged_at": "2026-10-02T18:43:00Z",
+      "merge_commit_sha": "447833b79fa5c0456d60bcbd8ec03ec109d92c23",
+      "head": {
+        "ref": "claude/evolution-overhaul-wotzl1",
+        "sha": "4607a8a7cdeecda3cf826dc63c435fdd41894f4c"
+      },
+      "base": {
+        "ref": "main",
+        "sha": "3b7b843e78ae3afcbd64c475816bfd4f3e83dc79"
+      },
+      "url": "https://github.com/79cbd8hmgj-wq/pokeplatinum-legacy/pull/15"
+    },
+    {
+      "number": 16,
+      "title": "Implement locked EXP and economy overhaul",
+      "state": "closed",
+      "draft": false,
+      "merged_at": "2026-10-02T19:54:23Z",
+      "merge_commit_sha": "fb9003d9d7894fc5b1c9c36ecaf9bdecb8176afd",
+      "head": {
+        "ref": "claude/platinum-exp-economy-overhaul-l8sxwp",
+        "sha": "997fe2932d5717be8121c0654afa5ecad6ddbeae"
+      },
+      "base": {
+        "ref": "main",
+        "sha": "447833b79fa5c0456d60bcbd8ec03ec109d92c23"
+      },
+      "url": "https://github.com/79cbd8hmgj-wq/pokeplatinum-legacy/pull/16"
+    },
+    {
+      "number": 17,
+      "title": "Implement Poké Ball capture overhaul",
+      "state": "closed",
+      "draft": false,
+      "merged_at": "2026-10-02T20:32:20Z",
+      "merge_commit_sha": "e2d73d33a702bc151ae283a1245ebf64575476ed",
+      "head": {
+        "ref": "claude/platinum-pokeball-overhaul-qf25mf",
+        "sha": "965eecd80e53f6e0cc662ac065aa08beedc132ff"
+      },
+      "base": {
+        "ref": "main",
+        "sha": "fb9003d9d7894fc5b1c9c36ecaf9bdecb8176afd"
+      },
+      "url": "https://github.com/79cbd8hmgj-wq/pokeplatinum-legacy/pull/17"
+    },
+    {
+      "number": 18,
+      "title": "Implement Breeding 2.0 overhaul",
+      "state": "closed",
+      "draft": false,
+      "merged_at": "2026-10-02T21:13:19Z",
+      "merge_commit_sha": "77ff7a74ec0a46fcb594850db1d03d2768ddc775",
+      "head": {
+        "ref": "claude/platinum-breeding-2-t9m9o2",
+        "sha": "d423e96fa3b3ef64f4c1864d575d9142831e5dc1"
+      },
+      "base": {
+        "ref": "main",
+        "sha": "e2d73d33a702bc151ae283a1245ebf64575476ed"
+      },
+      "url": "https://github.com/79cbd8hmgj-wq/pokeplatinum-legacy/pull/18"
+    },
+    {
+      "number": 19,
+      "title": "Implement trainer overhaul",
+      "state": "closed",
+      "draft": false,
+      "merged_at": "2026-10-02T21:45:41Z",
+      "merge_commit_sha": "08092189cd4ea322a5b1b788a559a1ea2fbcbfd9",
+      "head": {
+        "ref": "claude/platinum-trainer-overhaul-3guoip",
+        "sha": "82d5fb2623b2ff30ffd3d3da563e57bb10ba0d38"
+      },
+      "base": {
+        "ref": "main",
+        "sha": "77ff7a74ec0a46fcb594850db1d03d2768ddc775"
+      },
+      "url": "https://github.com/79cbd8hmgj-wq/pokeplatinum-legacy/pull/19"
+    },
+    {
+      "number": 20,
+      "title": "Implement Legendary and Mythical availability overhaul",
+      "state": "closed",
+      "draft": false,
+      "merged_at": "2026-10-02T23:30:04Z",
+      "merge_commit_sha": "98f9cbdf43f9a8ef4c04c3f80e7ee0b6d9482638",
+      "head": {
+        "ref": "claude/platinum-legendary-events-vfuov1",
+        "sha": "4fc78bfae54b116aaf4f1528802b02f1c7f407a5"
+      },
+      "base": {
+        "ref": "main",
+        "sha": "08092189cd4ea322a5b1b788a559a1ea2fbcbfd9"
+      },
+      "url": "https://github.com/79cbd8hmgj-wq/pokeplatinum-legacy/pull/20"
+    },
+    {
+      "number": 21,
+      "title": "Implement Battle Frontier and postgame overhaul",
+      "state": "closed",
+      "draft": false,
+      "merged_at": "2026-10-03T00:22:35Z",
+      "merge_commit_sha": "19cbadaaa296b7ae1c51e2be2e99226fe3d42813",
+      "head": {
+        "ref": "claude/platinum-frontier-postgame-7afa9h",
+        "sha": "f6be63c6ae86ecf4555b63aa9aace1bca2ef59e5"
+      },
+      "base": {
+        "ref": "main",
+        "sha": "98f9cbdf43f9a8ef4c04c3f80e7ee0b6d9482638"
+      },
+      "url": "https://github.com/79cbd8hmgj-wq/pokeplatinum-legacy/pull/21"
+    },
+    {
+      "number": 22,
+      "title": "Add final integration and release QA framework",
+      "state": "closed",
+      "draft": false,
+      "merged_at": "2026-10-03T01:17:45Z",
+      "merge_commit_sha": "2826e8cd207e01584798a97f49daa3b01f766ce6",
+      "head": {
+        "ref": "claude/platinum-final-integration-qa-ndhuc4",
+        "sha": "41800889237f7e0ea4f755b1433aa7c9b9dff024"
+      },
+      "base": {
+        "ref": "main",
+        "sha": "19cbadaaa296b7ae1c51e2be2e99226fe3d42813"
+      },
+      "url": "https://github.com/79cbd8hmgj-wq/pokeplatinum-legacy/pull/22"
+    },
+    {
+      "number": 23,
+      "title": "Add Mystery Egg starter design and implementation plan",
+      "state": "closed",
+      "draft": false,
+      "merged_at": "2026-10-03T02:00:02Z",
+      "merge_commit_sha": "6fc1eedfec637041733b5e5d9626a49c7524daa9",
+      "head": {
+        "ref": "design/mystery-egg-starter",
+        "sha": "0844b25b64f14212da90ddf4e8ef27caa6c55e75"
+      },
+      "base": {
+        "ref": "main",
+        "sha": "2826e8cd207e01584798a97f49daa3b01f766ce6"
+      },
+      "url": "https://github.com/79cbd8hmgj-wq/pokeplatinum-legacy/pull/23"
+    },
+    {
+      "number": 24,
+      "title": "Implement Mystery Egg starter system",
+      "state": "closed",
+      "draft": false,
+      "merged_at": "2026-10-03T02:33:51Z",
+      "merge_commit_sha": "75d0adbf3aa0f7caf1866929090f4387a5d23124",
+      "head": {
+        "ref": "claude/platinum-mystery-egg-starter-fsjcgi",
+        "sha": "66a1f3b6f767ffaac5057f9d1242da5c4130e227"
+      },
+      "base": {
+        "ref": "main",
+        "sha": "6fc1eedfec637041733b5e5d9626a49c7524daa9"
+      },
+      "url": "https://github.com/79cbd8hmgj-wq/pokeplatinum-legacy/pull/24"
+    },
+    {
+      "number": 25,
+      "title": "Upload successful ROM builds as Actions artifacts",
+      "state": "closed",
+      "draft": false,
+      "merged_at": "2026-10-03T03:18:27Z",
+      "merge_commit_sha": "37519f1443e1af70e9d7dad68c489cbcfe657f95",
+      "head": {
+        "ref": "ci/upload-built-roms",
+        "sha": "a5e2c943e154fb556c5dbaa70aec7ec3893a7744"
+      },
+      "base": {
+        "ref": "main",
+        "sha": "75d0adbf3aa0f7caf1866929090f4387a5d23124"
+      },
+      "url": "https://github.com/79cbd8hmgj-wq/pokeplatinum-legacy/pull/25"
+    },
+    {
+      "number": 26,
+      "title": "Fix Mystery Egg starter runtime transition and visuals",
+      "state": "closed",
+      "draft": false,
+      "merged_at": "2026-10-03T03:55:00Z",
+      "merge_commit_sha": "97a6b431ea9acf4183d801b8b5f36f9a987bcc3e",
+      "head": {
+        "ref": "claude/mystery-egg-runtime-fixes-jwjnx1",
+        "sha": "8ded5668d1eba0bd0a105675e9e17e346a617bb9"
+      },
+      "base": {
+        "ref": "main",
+        "sha": "37519f1443e1af70e9d7dad68c489cbcfe657f95"
+      },
+      "url": "https://github.com/79cbd8hmgj-wq/pokeplatinum-legacy/pull/26"
+    },
+    {
+      "number": 27,
+      "title": "Add compile-gated D8 Mystery Egg chooser/return trace checkpoints (LOGGING_ENABLED only)",
+      "state": "closed",
+      "draft": false,
+      "merged_at": null,
+      "merge_commit_sha": null,
+      "head": {
+        "ref": "claude/mystery-egg-chooser-blocker-ts8ik0",
+        "sha": "df117db32484861a2a6704699266133b9e635a6c"
+      },
+      "base": {
+        "ref": "main",
+        "sha": "97a6b431ea9acf4183d801b8b5f36f9a987bcc3e"
+      },
+      "url": "https://github.com/79cbd8hmgj-wq/pokeplatinum-legacy/pull/27"
+    },
+    {
+      "number": 28,
+      "title": "Simplify Mystery Egg starter flow to vanilla-safe award path",
+      "state": "closed",
+      "draft": false,
+      "merged_at": "2026-10-03T23:15:04Z",
+      "merge_commit_sha": "01b5e63ef560f4c36f3aae3a99cee85df7ab211e",
+      "head": {
+        "ref": "claude/mystery-egg-starter-simplify-cmm9ss",
+        "sha": "c2b7e02ceed57a272b7bddb24a74cc657f2650b4"
+      },
+      "base": {
+        "ref": "main",
+        "sha": "97a6b431ea9acf4183d801b8b5f36f9a987bcc3e"
+      },
+      "url": "https://github.com/79cbd8hmgj-wq/pokeplatinum-legacy/pull/28"
+    },
+    {
+      "number": 29,
+      "title": "Restore vanilla starter-state semantics for Mystery starter system",
+      "state": "closed",
+      "draft": false,
+      "merged_at": "2026-10-04T00:33:37Z",
+      "merge_commit_sha": "880f550640f72a86e41c33c7b6bf2cbddd88e746",
+      "head": {
+        "ref": "claude/starter-state-refactor-tb6v2x",
+        "sha": "267e83652a066a3b767d3f6bcfae1f6a53370460"
+      },
+      "base": {
+        "ref": "main",
+        "sha": "01b5e63ef560f4c36f3aae3a99cee85df7ab211e"
+      },
+      "url": "https://github.com/79cbd8hmgj-wq/pokeplatinum-legacy/pull/29"
+    },
+    {
+      "number": 30,
+      "title": "Restore vanilla chooser exit contract with Mystery Egg visuals",
+      "state": "closed",
+      "draft": false,
+      "merged_at": "2026-10-04T01:14:20Z",
+      "merge_commit_sha": "41e7524ac457b0acbb22c66975083acb4d312984",
+      "head": {
+        "ref": "claude/chooser-exit-mystery-egg-g6auyd",
+        "sha": "4dfc7d258c431f008b7fb0fc4d5e0843ccc290f4"
+      },
+      "base": {
+        "ref": "main",
+        "sha": "880f550640f72a86e41c33c7b6bf2cbddd88e746"
+      },
+      "url": "https://github.com/79cbd8hmgj-wq/pokeplatinum-legacy/pull/30"
+    },
+    {
+      "number": 31,
+      "title": "D8 diagnostic A: fully vanilla chooser + current Mystery Starter backend",
+      "state": "closed",
+      "draft": true,
+      "merged_at": null,
+      "merge_commit_sha": "41dc705944935687e80bd81cac424ba3f3d1eefc",
+      "head": {
+        "ref": "diag/d8-vanilla-chooser-a",
+        "sha": "3447797dcc822e4d837ae44bf8289b68b57ac5aa"
+      },
+      "base": {
+        "ref": "main",
+        "sha": "41e7524ac457b0acbb22c66975083acb4d312984"
+      },
+      "url": "https://github.com/79cbd8hmgj-wq/pokeplatinum-legacy/pull/31"
+    },
+    {
+      "number": 32,
+      "title": "D8 diagnostic B: full vanilla starter-path control",
+      "state": "closed",
+      "draft": true,
+      "merged_at": null,
+      "merge_commit_sha": "394c1ff0b29ea9541bc6707570982770c61c4116",
+      "head": {
+        "ref": "diag/d8-full-vanilla-control-b",
+        "sha": "2c411165e0c656b142f429a901839ca696b80406"
+      },
+      "base": {
+        "ref": "main",
+        "sha": "41e7524ac457b0acbb22c66975083acb4d312984"
+      },
+      "url": "https://github.com/79cbd8hmgj-wq/pokeplatinum-legacy/pull/32"
+    },
+    {
+      "number": 33,
+      "title": "D8 diagnostic C: RNG-only backend isolation",
+      "state": "closed",
+      "draft": true,
+      "merged_at": null,
+      "merge_commit_sha": "47b0dd4e414430c876895c64d7c53b2a6443ae01",
+      "head": {
+        "ref": "diag/d8-backend-c-rng-only",
+        "sha": "b7bc11a3f9bc4a7f0a77509edb05c14a454a8ce5"
+      },
+      "base": {
+        "ref": "main",
+        "sha": "41e7524ac457b0acbb22c66975083acb4d312984"
+      },
+      "url": "https://github.com/79cbd8hmgj-wq/pokeplatinum-legacy/pull/33"
+    },
+    {
+      "number": 34,
+      "title": "D8 diagnostic D: Mystery variable-write isolation",
+      "state": "closed",
+      "draft": true,
+      "merged_at": null,
+      "merge_commit_sha": "2f7431b894fbec11547720acd6c2fa01ca522779",
+      "head": {
+        "ref": "diag/d8-backend-d-mystery-var",
+        "sha": "24efff7236f90c153e27f8814444b77134a928a4"
+      },
+      "base": {
+        "ref": "main",
+        "sha": "41e7524ac457b0acbb22c66975083acb4d312984"
+      },
+      "url": "https://github.com/79cbd8hmgj-wq/pokeplatinum-legacy/pull/34"
+    },
+    {
+      "number": 35,
+      "title": "Harden D8 with script-native RNG after vanilla field return",
+      "state": "closed",
+      "draft": true,
+      "merged_at": null,
+      "merge_commit_sha": "674695eb122aeaac0374964710b187270f72af52",
+      "head": {
+        "ref": "fix/d8-script-native-starter",
+        "sha": "996e0570c06659d5ffef854e95239ce8478122d4"
+      },
+      "base": {
+        "ref": "main",
+        "sha": "41e7524ac457b0acbb22c66975083acb4d312984"
+      },
+      "url": "https://github.com/79cbd8hmgj-wq/pokeplatinum-legacy/pull/35"
+    },
+    {
+      "number": 36,
+      "title": "D8: harden Mystery Egg starter with native field-script backend",
+      "state": "closed",
+      "draft": true,
+      "merged_at": null,
+      "merge_commit_sha": null,
+      "head": {
+        "ref": "fix/d8-native-script-backend",
+        "sha": "254296e6e8e2bf62dc30c4745e0570a269b00e02"
+      },
+      "base": {
+        "ref": "main",
+        "sha": "41e7524ac457b0acbb22c66975083acb4d312984"
+      },
+      "url": "https://github.com/79cbd8hmgj-wq/pokeplatinum-legacy/pull/36"
+    },
+    {
+      "number": 37,
+      "title": "D8: harden Mystery Egg starter backend on vanilla field script flow",
+      "state": "closed",
+      "draft": true,
+      "merged_at": null,
+      "merge_commit_sha": "c10f83c16bf67c5acb2e3c19a858609582f300b9",
+      "head": {
+        "ref": "fix/d8-hardened-script-backend",
+        "sha": "4b691243f1bdb439c9c565fb9fa287c1d84fde45"
+      },
+      "base": {
+        "ref": "main",
+        "sha": "41e7524ac457b0acbb22c66975083acb4d312984"
+      },
+      "url": "https://github.com/79cbd8hmgj-wq/pokeplatinum-legacy/pull/37"
+    },
+    {
+      "number": 38,
+      "title": "D8: hardened Mystery Egg starter backend v2",
+      "state": "closed",
+      "draft": false,
+      "merged_at": "2026-10-04T02:39:09Z",
+      "merge_commit_sha": "0b08a57d0d49aa562e60c0b536d3b718a5e320b2",
+      "head": {
+        "ref": "fix/d8-hardened-script-backend",
+        "sha": "2c5e745cf5e68fefd9e77a73299501bab9f02ca6"
+      },
+      "base": {
+        "ref": "main",
+        "sha": "41e7524ac457b0acbb22c66975083acb4d312984"
+      },
+      "url": "https://github.com/79cbd8hmgj-wq/pokeplatinum-legacy/pull/38"
+    },
+    {
+      "number": 39,
+      "title": "Fix early Poké Ball shop progression",
+      "state": "closed",
+      "draft": false,
+      "merged_at": null,
+      "merge_commit_sha": "a7a7c6ebd9c6337a7bc8b022010924a10d9d741d",
+      "head": {
+        "ref": "fix/pokeball-early-distribution",
+        "sha": "fa8a7b3186479a5254eaa9d3424f1c81f5db0266"
+      },
+      "base": {
+        "ref": "main",
+        "sha": "0b08a57d0d49aa562e60c0b536d3b718a5e320b2"
+      },
+      "url": "https://github.com/79cbd8hmgj-wq/pokeplatinum-legacy/pull/39"
+    },
+    {
+      "number": 40,
+      "title": "Fix Poké Ball shop progression and repurposed identities",
+      "state": "closed",
+      "draft": false,
+      "merged_at": null,
+      "merge_commit_sha": "1def2279dc2031b6bacb9cee488f912282c79f81",
+      "head": {
+        "ref": "fix/pokeball-shop-progression",
+        "sha": "f41093a6f4ac46315031ef3056ee2eb72eeccc9f"
+      },
+      "base": {
+        "ref": "main",
+        "sha": "0b08a57d0d49aa562e60c0b536d3b718a5e320b2"
+      },
+      "url": "https://github.com/79cbd8hmgj-wq/pokeplatinum-legacy/pull/40"
+    },
+    {
+      "number": 41,
+      "title": "Restore locked Pass B light-enrichment changes",
+      "state": "closed",
+      "draft": false,
+      "merged_at": "2026-10-04T13:57:18Z",
+      "merge_commit_sha": "13b83a530472841e258286e7516f1abcb2da51c9",
+      "head": {
+        "ref": "fix/pass-b-gen1-light-enrichment",
+        "sha": "7e24b5e7f1b6c31ff46cb8bdead9bc0f1e05fad2"
+      },
+      "base": {
+        "ref": "main",
+        "sha": "0b08a57d0d49aa562e60c0b536d3b718a5e320b2"
+      },
+      "url": "https://github.com/79cbd8hmgj-wq/pokeplatinum-legacy/pull/41"
+    },
+    {
+      "number": 42,
+      "title": "Restore locked Pass B role-repair changes",
+      "state": "closed",
+      "draft": false,
+      "merged_at": "2026-10-04T13:58:19Z",
+      "merge_commit_sha": "7a5b293d047ce9ce78fc85b48acdf71af70099a9",
+      "head": {
+        "ref": "fix/pass-b-role-repair-recovery",
+        "sha": "758c64136e3bc7b2a992f61144087f88712b98e1"
+      },
+      "base": {
+        "ref": "main",
+        "sha": "0b08a57d0d49aa562e60c0b536d3b718a5e320b2"
+      },
+      "url": "https://github.com/79cbd8hmgj-wq/pokeplatinum-legacy/pull/42"
+    },
+    {
+      "number": 43,
+      "title": "Document completed Pass B integrity recovery",
+      "state": "closed",
+      "draft": false,
+      "merged_at": "2026-10-04T14:14:49Z",
+      "merge_commit_sha": "d16e7eb85c33d0c388cfa2d5cf70667bda441c99",
+      "head": {
+        "ref": "docs/pass-b-integrity-recovery",
+        "sha": "76bd8bf6a76f792f2b47a8d6a7a539c9c89f0b90"
+      },
+      "base": {
+        "ref": "main",
+        "sha": "7a5b293d047ce9ce78fc85b48acdf71af70099a9"
+      },
+      "url": "https://github.com/79cbd8hmgj-wq/pokeplatinum-legacy/pull/43"
+    },
+    {
+      "number": 44,
+      "title": "Add post-Pass-B recovery integrity audit",
+      "state": "closed",
+      "draft": false,
+      "merged_at": "2026-10-04T14:21:12Z",
+      "merge_commit_sha": "605a81b86be71a6c3dd73848b73dd27eb3b805b6",
+      "head": {
+        "ref": "audit/post-pass-b-recovery-integrity",
+        "sha": "65d95c6d6d3ef4250ef5fac2c8926b0874822d6e"
+      },
+      "base": {
+        "ref": "main",
+        "sha": "d16e7eb85c33d0c388cfa2d5cf70667bda441c99"
+      },
+      "url": "https://github.com/79cbd8hmgj-wq/pokeplatinum-legacy/pull/44"
+    },
+    {
+      "number": 45,
+      "title": "Close post-recovery static validation gaps",
+      "state": "closed",
+      "draft": false,
+      "merged_at": null,
+      "merge_commit_sha": null,
+      "head": {
+        "ref": "fix/post-recovery-static-validation",
+        "sha": "8cd84bde319b59b137a61ef0c3ee7a41084fcbb6"
+      },
+      "base": {
+        "ref": "main",
+        "sha": "605a81b86be71a6c3dd73848b73dd27eb3b805b6"
+      },
+      "url": "https://github.com/79cbd8hmgj-wq/pokeplatinum-legacy/pull/45"
+    },
+    {
+      "number": 46,
+      "title": "Finish post-recovery static validation",
+      "state": "closed",
+      "draft": false,
+      "merged_at": "2026-10-04T15:11:53Z",
+      "merge_commit_sha": "a64983fb9b56321e33912ce921ea746a23b287cc",
+      "head": {
+        "ref": "qa/post-recovery-master-validation",
+        "sha": "ed5e8b4eaf91ae4e8d78d91e3c83e46fab4ca21f"
+      },
+      "base": {
+        "ref": "main",
+        "sha": "605a81b86be71a6c3dd73848b73dd27eb3b805b6"
+      },
+      "url": "https://github.com/79cbd8hmgj-wq/pokeplatinum-legacy/pull/46"
+    },
+    {
+      "number": 47,
+      "title": "Define G7 Modern DS Remaster visual overhaul",
+      "state": "closed",
+      "draft": false,
+      "merged_at": "2026-10-04T15:46:02Z",
+      "merge_commit_sha": "4131830e01db65a8dabf826528f110eb715eb4e2",
+      "head": {
+        "ref": "docs/g7-modern-ds-remaster",
+        "sha": "efbea64dcb4b356ae7a62b04b650926ec08f5738"
+      },
+      "base": {
+        "ref": "main",
+        "sha": "a64983fb9b56321e33912ce921ea746a23b287cc"
+      },
+      "url": "https://github.com/79cbd8hmgj-wq/pokeplatinum-legacy/pull/47"
+    },
+    {
+      "number": 48,
+      "title": "Define Pass H Modern DS Remaster visual overhaul",
+      "state": "closed",
+      "draft": false,
+      "merged_at": "2026-10-04T15:46:50Z",
+      "merge_commit_sha": "0fa34882b81880996bdcfbe1b42c484e4cc7282a",
+      "head": {
+        "ref": "design/pass-h-modern-ds-remaster",
+        "sha": "850dc820ba5088b186e1a9db197b3c182c38184d"
+      },
+      "base": {
+        "ref": "main",
+        "sha": "4131830e01db65a8dabf826528f110eb715eb4e2"
+      },
+      "url": "https://github.com/79cbd8hmgj-wq/pokeplatinum-legacy/pull/48"
+    },
+    {
+      "number": 49,
+      "title": "Define G7 modern DS remaster visual overhaul",
+      "state": "closed",
+      "draft": false,
+      "merged_at": "2026-10-04T15:49:53Z",
+      "merge_commit_sha": "7962fb895baaf8fad1f74d920d1a2f9a1ffca8f9",
+      "head": {
+        "ref": "docs/g7-modern-ds-remaster",
+        "sha": "a2d95e1dae21ac2cffdbb06f10a7afb167803b0c"
+      },
+      "base": {
+        "ref": "main",
+        "sha": "0fa34882b81880996bdcfbe1b42c484e4cc7282a"
+      },
+      "url": "https://github.com/79cbd8hmgj-wq/pokeplatinum-legacy/pull/49"
+    },
+    {
+      "number": 50,
+      "title": "G7: modernize battle command UI, move selection, healthboxes, and message frames",
+      "state": "closed",
+      "draft": false,
+      "merged_at": "2026-10-04T17:45:47Z",
+      "merge_commit_sha": "45b8048138ca9735a5899be9b2b8a81d849e367e",
+      "head": {
+        "ref": "claude/visual-g7-modern-ds-remaster-mh15sl",
+        "sha": "f61538b460929a8bd892278cfdff45dd29f331b2"
+      },
+      "base": {
+        "ref": "main",
+        "sha": "7962fb895baaf8fad1f74d920d1a2f9a1ffca8f9"
+      },
+      "url": "https://github.com/79cbd8hmgj-wq/pokeplatinum-legacy/pull/50"
+    },
+    {
+      "number": 51,
+      "title": "Document bounded Claude execution protocol for G7",
+      "state": "closed",
+      "draft": false,
+      "merged_at": "2026-10-04T17:53:19Z",
+      "merge_commit_sha": "c3d6bb36d0624ec74c39add542b339e849e465ae",
+      "head": {
+        "ref": "docs/g7-claude-execution-protocol",
+        "sha": "db487156138755e211fe26372d9cc768a10b76c8"
+      },
+      "base": {
+        "ref": "main",
+        "sha": "45b8048138ca9735a5899be9b2b8a81d849e367e"
+      },
+      "url": "https://github.com/79cbd8hmgj-wq/pokeplatinum-legacy/pull/51"
+    },
+    {
+      "number": 52,
+      "title": "Scope Claude sessions to complete full G7 sections",
+      "state": "closed",
+      "draft": false,
+      "merged_at": "2026-10-04T17:56:36Z",
+      "merge_commit_sha": "d7c1ec09cc809f87ee5de028693da452ba2395d7",
+      "head": {
+        "ref": "docs/g7-section-session-protocol",
+        "sha": "3e50f60b35fd9fe9c42d8ace32f828dcbb342d30"
+      },
+      "base": {
+        "ref": "main",
+        "sha": "c3d6bb36d0624ec74c39add542b339e849e465ae"
+      },
+      "url": "https://github.com/79cbd8hmgj-wq/pokeplatinum-legacy/pull/52"
+    },
+    {
+      "number": 53,
+      "title": "G7.4 core menus: Party, Summary, Bag, Start, Shop focus/hierarchy refresh",
+      "state": "closed",
+      "draft": false,
+      "merged_at": "2026-10-04T18:40:03Z",
+      "merge_commit_sha": "4ad9733adb11f9d48ac4d674faf5ac5b150531cf",
+      "head": {
+        "ref": "claude/visual-g7-core-menus-scr776",
+        "sha": "f90a7ff43ff96d9c7c5cc853af5044ac454435f9"
+      },
+      "base": {
+        "ref": "main",
+        "sha": "d7c1ec09cc809f87ee5de028693da452ba2395d7"
+      },
+      "url": "https://github.com/79cbd8hmgj-wq/pokeplatinum-legacy/pull/53"
+    },
+    {
+      "number": 54,
+      "title": "Advance Claude handoff to G7.5",
+      "state": "closed",
+      "draft": false,
+      "merged_at": "2026-10-04T18:43:01Z",
+      "merge_commit_sha": "49aaf40b01c8b3a9d1208a8ecb70f31be3eef5d1",
+      "head": {
+        "ref": "docs/g7-next-section-g7-5",
+        "sha": "cb82c50725fbb4f82e8853f25bec26f8f623d304"
+      },
+      "base": {
+        "ref": "main",
+        "sha": "4ad9733adb11f9d48ac4d674faf5ac5b150531cf"
+      },
+      "url": "https://github.com/79cbd8hmgj-wq/pokeplatinum-legacy/pull/54"
+    },
+    {
+      "number": 55,
+      "title": "G7.5: polish global window indicators and fix runtime tile contracts",
+      "state": "closed",
+      "draft": false,
+      "merged_at": "2026-10-04T19:17:55Z",
+      "merge_commit_sha": "98e6bcebf4223c4e4d80c6dd0e26da40f3844806",
+      "head": {
+        "ref": "claude/g7-5-global-windows-m6zel6",
+        "sha": "b319c1a03260df130884b19f4b14e92aee04d9b2"
+      },
+      "base": {
+        "ref": "main",
+        "sha": "49aaf40b01c8b3a9d1208a8ecb70f31be3eef5d1"
+      },
+      "url": "https://github.com/79cbd8hmgj-wq/pokeplatinum-legacy/pull/55"
+    },
+    {
+      "number": 56,
+      "title": "Fix G7.5 window indicator contrast across all message frames",
+      "state": "closed",
+      "draft": false,
+      "merged_at": "2026-10-04T19:32:25Z",
+      "merge_commit_sha": "88a3cfdbfea12badf038b1833deecae6984c2b6a",
+      "head": {
+        "ref": "fix/g7-5-frame-indicator-contrast",
+        "sha": "1b5619f96388efbcc79607eb43e61996e8b37749"
+      },
+      "base": {
+        "ref": "main",
+        "sha": "98e6bcebf4223c4e4d80c6dd0e26da40f3844806"
+      },
+      "url": "https://github.com/79cbd8hmgj-wq/pokeplatinum-legacy/pull/56"
+    },
+    {
+      "number": 57,
+      "title": "Fix G7.5 indicator contrast across all message frames",
+      "state": "closed",
+      "draft": false,
+      "merged_at": "2026-10-04T19:34:02Z",
+      "merge_commit_sha": "a7d88c65c9cff78c9ba2e81bf4936d5beb6fca56",
+      "head": {
+        "ref": "fix/g7-5-all-frame-indicator-contrast",
+        "sha": "7a449310a06905a7e39e87e81e50450b6162aa8b"
+      },
+      "base": {
+        "ref": "main",
+        "sha": "98e6bcebf4223c4e4d80c6dd0e26da40f3844806"
+      },
+      "url": "https://github.com/79cbd8hmgj-wq/pokeplatinum-legacy/pull/57"
+    },
+    {
+      "number": 58,
+      "title": "Advance Claude handoff to G7.6",
+      "state": "closed",
+      "draft": false,
+      "merged_at": "2026-10-04T19:41:49Z",
+      "merge_commit_sha": "896570704f269ebdf3bb96d4767319f782a1305a",
+      "head": {
+        "ref": "docs/g7-next-section-g7-6",
+        "sha": "d982d22f5fb61b529a918ae0b2307358e68fd02e"
+      },
+      "base": {
+        "ref": "main",
+        "sha": "a7d88c65c9cff78c9ba2e81bf4936d5beb6fca56"
+      },
+      "url": "https://github.com/79cbd8hmgj-wq/pokeplatinum-legacy/pull/58"
+    },
+    {
+      "number": 59,
+      "title": "G7.6: complete overworld atmosphere escalation across seven environment groups",
+      "state": "closed",
+      "draft": false,
+      "merged_at": "2026-10-04T20:27:10Z",
+      "merge_commit_sha": "76f27a81895d93b6d9c8772a49a4cdec667f649a",
+      "head": {
+        "ref": "claude/g7-6-overworld-atmosphere-1aih7r",
+        "sha": "5f6f3e02548b8d7cb1839f98dcab16865b2cef7f"
+      },
+      "base": {
+        "ref": "main",
+        "sha": "896570704f269ebdf3bb96d4767319f782a1305a"
+      },
+      "url": "https://github.com/79cbd8hmgj-wq/pokeplatinum-legacy/pull/59"
+    },
+    {
+      "number": 60,
+      "title": "G7.7 Final Visual Cohesion",
+      "state": "closed",
+      "draft": false,
+      "merged_at": "2026-10-04T21:38:02Z",
+      "merge_commit_sha": "d9b520b3ae00c88339f294be28182ff32e7128a6",
+      "head": {
+        "ref": "claude/g7-7-final-cohesion-sue0rz",
+        "sha": "963c41a0a33e890a919e78300e1802b49e92f6ca"
+      },
+      "base": {
+        "ref": "main",
+        "sha": "76f27a81895d93b6d9c8772a49a4cdec667f649a"
+      },
+      "url": "https://github.com/79cbd8hmgj-wq/pokeplatinum-legacy/pull/60"
+    },
+    {
+      "number": 61,
+      "title": "Reapply Poké Ball progression on current main",
+      "state": "closed",
+      "draft": false,
+      "merged_at": "2026-10-04T22:49:09Z",
+      "merge_commit_sha": "3472ac90ce4f718dfcf4a6fa55a201f23e01baae",
+      "head": {
+        "ref": "fix/pokeball-progression-clean",
+        "sha": "1cbd6af3ff5b3d9dfc5489a01fbd31ef9f511a03"
+      },
+      "base": {
+        "ref": "main",
+        "sha": "d9b520b3ae00c88339f294be28182ff32e7128a6"
+      },
+      "url": "https://github.com/79cbd8hmgj-wq/pokeplatinum-legacy/pull/61"
+    },
+    {
+      "number": 62,
+      "title": "Add DS donor asset compatibility framework",
+      "state": "closed",
+      "draft": false,
+      "merged_at": null,
+      "merge_commit_sha": null,
+      "head": {
+        "ref": "feature/ds-donor-asset-framework",
+        "sha": "410efd6c25a56a0b47ab5563630028f33083d56c"
+      },
+      "base": {
+        "ref": "main",
+        "sha": "3472ac90ce4f718dfcf4a6fa55a201f23e01baae"
+      },
+      "url": "https://github.com/79cbd8hmgj-wq/pokeplatinum-legacy/pull/62"
+    },
+    {
+      "number": 63,
+      "title": "visual: add deterministic Lane A P1 visual-review ledger builder",
+      "state": "closed",
+      "draft": false,
+      "merged_at": "2026-10-05T20:06:59Z",
+      "merge_commit_sha": "1f5abdf8e0cbbd02f6dce624624934f584d98056",
+      "head": {
+        "ref": "claude/platinum-lane-a-p1-review-5lk63t",
+        "sha": "fefddf90db98bac5f8c1cdba4b23d403d6553066"
+      },
+      "base": {
+        "ref": "main",
+        "sha": "66b16ccb820faa24cad8490719e2441de857b1d4"
+      },
+      "url": "https://github.com/79cbd8hmgj-wq/pokeplatinum-legacy/pull/63"
+    },
+    {
+      "number": 64,
+      "title": "visual: fix Ranger NCBR scanline decode and OAM palette row; rerun Lane A artifacts",
+      "state": "closed",
+      "draft": false,
+      "merged_at": "2026-10-06T01:39:57Z",
+      "merge_commit_sha": "28a545c25c9b9f7c35008e4017c63b19d7312de0",
+      "head": {
+        "ref": "claude/ranger-renderer-investigation-pskz0j",
+        "sha": "020d01e359398868566f3803a694c5e9aeedcc3a"
+      },
+      "base": {
+        "ref": "main",
+        "sha": "1f5abdf8e0cbbd02f6dce624624934f584d98056"
+      },
+      "url": "https://github.com/79cbd8hmgj-wq/pokeplatinum-legacy/pull/64"
+    },
+    {
+      "number": 65,
+      "title": "visual: donor decode recovery across Lanes A–E (64,841 assets curated)",
+      "state": "closed",
+      "draft": false,
+      "merged_at": "2026-10-07T13:57:30Z",
+      "merge_commit_sha": "186dee00b2e0d1c6f9d3b7cf779b03cd19a62363",
+      "head": {
+        "ref": "claude/lane-b-decode-recovery-v42wak",
+        "sha": "dee77f90f82238ec711fb2cb5feb5292bc941979"
+      },
+      "base": {
+        "ref": "main",
+        "sha": "aa47051f3d17c017ae31fbbd8f6836690c4bc2e9"
+      },
+      "url": "https://github.com/79cbd8hmgj-wq/pokeplatinum-legacy/pull/65"
+    },
+    {
+      "number": 66,
+      "title": "visual: donor selection framework + pokemon_icons pilot",
+      "state": "closed",
+      "draft": false,
+      "merged_at": "2026-10-07T17:02:54Z",
+      "merge_commit_sha": "fdbe2d088b95fc4e8bb87aab5b1544f5b9b19bbb",
+      "head": {
+        "ref": "claude/donor-selection-framework-ta4uaq",
+        "sha": "d88033e4a605fdeb40c595d43c08ffe7c4998259"
+      },
+      "base": {
+        "ref": "main",
+        "sha": "186dee00b2e0d1c6f9d3b7cf779b03cd19a62363"
+      },
+      "url": "https://github.com/79cbd8hmgj-wq/pokeplatinum-legacy/pull/66"
+    },
+    {
+      "number": 67,
+      "title": "selection v3: canonical 8-class opportunity taxonomy, findings migration, queue by opportunity type",
+      "state": "closed",
+      "draft": false,
+      "merged_at": "2026-10-07T19:11:36Z",
+      "merge_commit_sha": "be13c4cee1215b21fe983b33fc6d866fbecf362c",
+      "head": {
+        "ref": "claude/donor-selection-framework-5w0q9e",
+        "sha": "9f49f3cce91c59af274c73692ea8fe4544acb225"
+      },
+      "base": {
+        "ref": "main",
+        "sha": "fdbe2d088b95fc4e8bb87aab5b1544f5b9b19bbb"
+      },
+      "url": "https://github.com/79cbd8hmgj-wq/pokeplatinum-legacy/pull/67"
+    },
+    {
+      "number": 68,
+      "title": "selection: DS high-value evidence closure (PMD BPA, Ranger tilemaps, HGSS 3D/followers/UI)",
+      "state": "closed",
+      "draft": false,
+      "merged_at": "2026-10-07T20:05:07Z",
+      "merge_commit_sha": "21b909dd6c0bdd57c86a83537e46113d8733069f",
+      "head": {
+        "ref": "claude/ds-evidence-closure-015qdm",
+        "sha": "5b80e3b13cf1b4eee3e0e0d928bf61b26660458a"
+      },
+      "base": {
+        "ref": "main",
+        "sha": "be13c4cee1215b21fe983b33fc6d866fbecf362c"
+      },
+      "url": "https://github.com/79cbd8hmgj-wq/pokeplatinum-legacy/pull/68"
+    },
+    {
+      "number": 69,
+      "title": "selection: add HGSS field 3D, map texture, and follower catalog extension",
+      "state": "closed",
+      "draft": false,
+      "merged_at": "2026-10-07T20:38:35Z",
+      "merge_commit_sha": "ad2b61bb04f721f2765da0347bdf642643135d79",
+      "head": {
+        "ref": "claude/ds-evidence-closure-015qdm",
+        "sha": "3cfd2fa8ad5a28e76d694b38a9b15c2d00d363f3"
+      },
+      "base": {
+        "ref": "main",
+        "sha": "21b909dd6c0bdd57c86a83537e46113d8733069f"
+      },
+      "url": "https://github.com/79cbd8hmgj-wq/pokeplatinum-legacy/pull/69"
+    },
+    {
+      "number": 70,
+      "title": "selection: cross-donor implementation plan (3 vertical slices) + ranking + mockups",
+      "state": "closed",
+      "draft": false,
+      "merged_at": "2026-10-08T06:27:38Z",
+      "merge_commit_sha": "7e932b643ce77456952c9462922cf4c89ce7a6fd",
+      "head": {
+        "ref": "claude/ds-cross-donor-synthesis-rp5gc0",
+        "sha": "84a0e964be51d843a22cb336a7f7aaa4e52a20cc"
+      },
+      "base": {
+        "ref": "main",
+        "sha": "ad2b61bb04f721f2765da0347bdf642643135d79"
+      },
+      "url": "https://github.com/79cbd8hmgj-wq/pokeplatinum-legacy/pull/70"
+    },
+    {
+      "number": 71,
+      "title": "visual: seed GBA/GBC donor mining phase",
+      "state": "closed",
+      "draft": false,
+      "merged_at": "2026-10-08T08:48:06Z",
+      "merge_commit_sha": "4c0c75247dd5f7db5f6a892a28d6c3484d607222",
+      "head": {
+        "ref": "setup/gba-gbc-mining-seed",
+        "sha": "d3c46b5e3136c43bf390b83b56d917304c924b4f"
+      },
+      "base": {
+        "ref": "main",
+        "sha": "7e932b643ce77456952c9462922cf4c89ce7a6fd"
+      },
+      "url": "https://github.com/79cbd8hmgj-wq/pokeplatinum-legacy/pull/71"
+    },
+    {
+      "number": 72,
+      "title": "visual: formalize GBA/GBC B1 Emerald seeds",
+      "state": "closed",
+      "draft": false,
+      "merged_at": "2026-10-08T09:05:30Z",
+      "merge_commit_sha": "fbe35de0ec260c8fcdd33b71bdfe6ca143f9c020",
+      "head": {
+        "ref": "visual/gba-gbc-b1-emerald-seed-formalization",
+        "sha": "5fe77c61d00aa6d9f88659e2ac9f3c641a02fd11"
+      },
+      "base": {
+        "ref": "main",
+        "sha": "4c0c75247dd5f7db5f6a892a28d6c3484d607222"
+      },
+      "url": "https://github.com/79cbd8hmgj-wq/pokeplatinum-legacy/pull/72"
+    },
+    {
+      "number": 73,
+      "title": "visual: close Emerald field-effect parity evidence",
+      "state": "closed",
+      "draft": false,
+      "merged_at": "2026-10-08T09:21:10Z",
+      "merge_commit_sha": "20b41eea131093e0322e940eb4702f5c22381bf2",
+      "head": {
+        "ref": "visual/gba-gbc-b1_5-env-parity-closure",
+        "sha": "b19eecc5658f9ccf268960b70220383f522bd42e"
+      },
+      "base": {
+        "ref": "main",
+        "sha": "fbe35de0ec260c8fcdd33b71bdfe6ca143f9c020"
+      },
+      "url": "https://github.com/79cbd8hmgj-wq/pokeplatinum-legacy/pull/73"
+    },
+    {
+      "number": 74,
+      "title": "visual: GBA/GBC B2 formalize FireRed seeds (map preview, palette sequences, Deoxys states)",
+      "state": "closed",
+      "draft": false,
+      "merged_at": "2026-10-08T09:41:13Z",
+      "merge_commit_sha": "0fff45ff9cfaf8367adfb81eed9651ac5d4431bf",
+      "head": {
+        "ref": "claude/firered-seed-formalization-e4ufrb",
+        "sha": "b1b96dc38dff6eaf76dd58c34ea3730879af1e0e"
+      },
+      "base": {
+        "ref": "main",
+        "sha": "20b41eea131093e0322e940eb4702f5c22381bf2"
+      },
+      "url": "https://github.com/79cbd8hmgj-wq/pokeplatinum-legacy/pull/74"
+    },
+    {
+      "number": 75,
+      "title": "visual: GBA/GBC B3 — close PMD Red battler status overlay seed",
+      "state": "closed",
+      "draft": false,
+      "merged_at": "2026-10-08T09:55:22Z",
+      "merge_commit_sha": "43fc7ffad5f66a6d11a6b5a3d33818d9b259ca04",
+      "head": {
+        "ref": "claude/b3-pmd-red-status-overlay-mczdhs",
+        "sha": "b1ae9dc320844ee8bc203d6dd921cfd226e56969"
+      },
+      "base": {
+        "ref": "main",
+        "sha": "0fff45ff9cfaf8367adfb81eed9651ac5d4431bf"
+      },
+      "url": "https://github.com/79cbd8hmgj-wq/pokeplatinum-legacy/pull/75"
+    },
+    {
+      "number": 76,
+      "title": "visual: GBA/GBC B4 Crystal + Yellow specialized donor pass",
+      "state": "closed",
+      "draft": false,
+      "merged_at": "2026-10-08T10:21:37Z",
+      "merge_commit_sha": "81168942c72fcca66e32e185dfe334cb6c7b7848",
+      "head": {
+        "ref": "claude/b4-crystal-yellow-donor-pass",
+        "sha": "27213aa71769ebfba77f85f59651138bebe83b32"
+      },
+      "base": {
+        "ref": "main",
+        "sha": "43fc7ffad5f66a6d11a6b5a3d33818d9b259ca04"
+      },
+      "url": "https://github.com/79cbd8hmgj-wq/pokeplatinum-legacy/pull/76"
+    },
+    {
+      "number": 77,
+      "title": "visual: GBA/GBC B7 final synthesis - cross-generation ranked implementation plan",
+      "state": "closed",
+      "draft": false,
+      "merged_at": "2026-10-08T10:58:25Z",
+      "merge_commit_sha": "99f26021d38784e511e9ddb8c29e832448d69443",
+      "head": {
+        "ref": "claude/gba-gbc-cross-gen-synthesis-xxods7",
+        "sha": "74c1fac28add590e5b7da92ccfaa117d7f3fc812"
+      },
+      "base": {
+        "ref": "main",
+        "sha": "81168942c72fcca66e32e185dfe334cb6c7b7848"
+      },
+      "url": "https://github.com/79cbd8hmgj-wq/pokeplatinum-legacy/pull/77"
+    },
+    {
+      "number": 78,
+      "title": "visual: preflight IO-PAL-CYCLE implementation",
+      "state": "closed",
+      "draft": false,
+      "merged_at": "2026-10-08T11:14:55Z",
+      "merge_commit_sha": "0c1b488b517ad583883f40e79a41b8923b791bf2",
+      "head": {
+        "ref": "prep/io-pal-cycle-preflight",
+        "sha": "d23cb0840ec90c518c297236f9e3c4c96f9f78fd"
+      },
+      "base": {
+        "ref": "main",
+        "sha": "99f26021d38784e511e9ddb8c29e832448d69443"
+      },
+      "url": "https://github.com/79cbd8hmgj-wq/pokeplatinum-legacy/pull/78"
+    },
+    {
+      "number": 79,
+      "title": "visual: IO-PAL-CYCLE water terrain palette cycle pilot",
+      "state": "closed",
+      "draft": false,
+      "merged_at": "2026-10-08T12:37:07Z",
+      "merge_commit_sha": "6c5d8a12952c659f186e6a9b733a17246d8b6c6c",
+      "head": {
+        "ref": "claude/io-pal-cycle-water-pilot-uno3qw",
+        "sha": "fe1cdbde4cefd44d35a08b1fbaab1fd2675e9ab2"
+      },
+      "base": {
+        "ref": "main",
+        "sha": "0c1b488b517ad583883f40e79a41b8923b791bf2"
+      },
+      "url": "https://github.com/79cbd8hmgj-wq/pokeplatinum-legacy/pull/79"
+    },
+    {
+      "number": 80,
+      "title": "visual: preflight IO-CARD Solaceon still-card implementation",
+      "state": "closed",
+      "draft": false,
+      "merged_at": "2026-10-08T12:38:51Z",
+      "merge_commit_sha": "70fec152786525b8cb4990f0c6303e99a8a43f89",
+      "head": {
+        "ref": "prep/io-card-solaceon-preflight",
+        "sha": "a5754d67f8e387d2dbb4fe8100a04def474146e7"
+      },
+      "base": {
+        "ref": "main",
+        "sha": "0c1b488b517ad583883f40e79a41b8923b791bf2"
+      },
+      "url": "https://github.com/79cbd8hmgj-wq/pokeplatinum-legacy/pull/80"
+    },
+    {
+      "number": 81,
+      "title": "visual: IO-CARD still-card system + Solaceon News Press pilot",
+      "state": "closed",
+      "draft": false,
+      "merged_at": "2026-10-08T12:55:32Z",
+      "merge_commit_sha": "c65993051ddea88ee671ac4e790fe9c34504cb05",
+      "head": {
+        "ref": "feat/io-card-solaceon-news",
+        "sha": "285e8434b1bbacde3dc64131ab3f51927086ed9f"
+      },
+      "base": {
+        "ref": "main",
+        "sha": "70fec152786525b8cb4990f0c6303e99a8a43f89"
+      },
+      "url": "https://github.com/79cbd8hmgj-wq/pokeplatinum-legacy/pull/81"
+    },
+    {
+      "number": 82,
+      "title": "visual: IO-STATUS composite overlay implementation preflight",
+      "state": "closed",
+      "draft": false,
+      "merged_at": "2026-10-08T13:34:54Z",
+      "merge_commit_sha": "7f5bfb981243358a93bbe72311bcef13a36bc4c4",
+      "head": {
+        "ref": "prep/io-status-composite-preflight",
+        "sha": "baa5490265e69e0fc9cadd12ffce77e5447b3292"
+      },
+      "base": {
+        "ref": "main",
+        "sha": "c65993051ddea88ee671ac4e790fe9c34504cb05"
+      },
+      "url": "https://github.com/79cbd8hmgj-wq/pokeplatinum-legacy/pull/82"
+    },
+    {
+      "number": 83,
+      "title": "docs: IO-STATUS preflight — resolve gates A/B/E, gate C budget and measurement procedure",
+      "state": "closed",
+      "draft": false,
+      "merged_at": "2026-10-08T22:22:36Z",
+      "merge_commit_sha": "96f63c296e4b842687981242f7b960b1f8a27707",
+      "head": {
+        "ref": "claude/io-status-composite-preflight-o65loy",
+        "sha": "6b5b2d68e86ab402eba87fb037d90e6a94bf9937"
+      },
+      "base": {
+        "ref": "main",
+        "sha": "7f5bfb981243358a93bbe72311bcef13a36bc4c4"
+      },
+      "url": "https://github.com/79cbd8hmgj-wq/pokeplatinum-legacy/pull/83"
+    },
+    {
+      "number": 84,
+      "title": "docs: IO-STATUS preflight second-pass (Gates A, B, C, E)",
+      "state": "closed",
+      "draft": false,
+      "merged_at": "2026-10-09T15:14:59Z",
+      "merge_commit_sha": "dcbffe80839971f6233ef2553cc943c5a0dabebc",
+      "head": {
+        "ref": "claude/io-status-investigation-cysfxz",
+        "sha": "2e99e8a7ac9923df3d15b01405dee90a067ee782"
+      },
+      "base": {
+        "ref": "main",
+        "sha": "96f63c296e4b842687981242f7b960b1f8a27707"
+      },
+      "url": "https://github.com/79cbd8hmgj-wq/pokeplatinum-legacy/pull/84"
+    },
+    {
+      "number": 85,
+      "title": "docs: establish visual implementation and runtime QA ledger",
+      "state": "closed",
+      "draft": false,
+      "merged_at": "2026-10-09T15:28:30Z",
+      "merge_commit_sha": "20aad84f9791d48ac5031a27b6039efb13450bdd",
+      "head": {
+        "ref": "audit/visual-implementation-ledger-20261009",
+        "sha": "6a954bab4c021ea26c2307bedc001cb345d1df30"
+      },
+      "base": {
+        "ref": "main",
+        "sha": "dcbffe80839971f6233ef2553cc943c5a0dabebc"
+      },
+      "url": "https://github.com/79cbd8hmgj-wq/pokeplatinum-legacy/pull/85"
+    },
+    {
+      "number": 86,
+      "title": "visual: IO-PREVIEW Eterna Forest location card pilot",
+      "state": "closed",
+      "draft": false,
+      "merged_at": "2026-10-09T17:50:01Z",
+      "merge_commit_sha": "6d00bcde9b27e6e179fcc28e5fe6a6505eabe28e",
+      "head": {
+        "ref": "claude/eterna-forest-location-card-z9pcd4",
+        "sha": "f2beaaaf51dd4b9850357e876c3aea1e57b93e57"
+      },
+      "base": {
+        "ref": "main",
+        "sha": "20aad84f9791d48ac5031a27b6039efb13450bdd"
+      },
+      "url": "https://github.com/79cbd8hmgj-wq/pokeplatinum-legacy/pull/86"
+    },
+    {
+      "number": 87,
+      "title": "visual: IO-PREVIEW Sinnoh expansion (Route 217, Mt. Coronet, Lake Verity, Lake Acuity, Distortion World)",
+      "state": "closed",
+      "draft": false,
+      "merged_at": "2026-10-09T17:59:46Z",
+      "merge_commit_sha": "14a23d2e7e8e94aaf4d1f0cffb6e5512895dd498",
+      "head": {
+        "ref": "claude/io-preview-sinnoh-expansion-hhdsss",
+        "sha": "dad7bb6de2a95720cc0785e08121ec3946d07129"
+      },
+      "base": {
+        "ref": "main",
+        "sha": "6d00bcde9b27e6e179fcc28e5fe6a6505eabe28e"
+      },
+      "url": "https://github.com/79cbd8hmgj-wq/pokeplatinum-legacy/pull/87"
+    },
+    {
+      "number": 88,
+      "title": "docs: IO-STATUS 3D renderer alternative to OAM headroom blocker",
+      "state": "closed",
+      "draft": false,
+      "merged_at": "2026-10-09T18:03:55Z",
+      "merge_commit_sha": "0be140e6cd9d46a7a7c3a0a52595ed8f3121c208",
+      "head": {
+        "ref": "audit/io-status-3d-renderer-feasibility",
+        "sha": "abe2f4e10dd458032d864a9153edddd214c2bb6f"
+      },
+      "base": {
+        "ref": "main",
+        "sha": "14a23d2e7e8e94aaf4d1f0cffb6e5512895dd498"
+      },
+      "url": "https://github.com/79cbd8hmgj-wq/pokeplatinum-legacy/pull/88"
+    },
+    {
+      "number": 89,
+      "title": "IO-STATUS: source-guarded 3D atlas occupancy proof",
+      "state": "closed",
+      "draft": false,
+      "merged_at": "2026-10-09T18:10:26Z",
+      "merge_commit_sha": "089cfc0f2a0dfd4466c964fcd13ae4406681cabf",
+      "head": {
+        "ref": "audit/io-status-atlas-write-ranges",
+        "sha": "80c03661a379b4cae43c0e7f8bea6e7769434dea"
+      },
+      "base": {
+        "ref": "main",
+        "sha": "0be140e6cd9d46a7a7c3a0a52595ed8f3121c208"
+      },
+      "url": "https://github.com/79cbd8hmgj-wq/pokeplatinum-legacy/pull/89"
+    },
+    {
+      "number": 90,
+      "title": "docs: IO-STATUS 3D palette ownership audit",
+      "state": "closed",
+      "draft": false,
+      "merged_at": "2026-10-09T18:12:20Z",
+      "merge_commit_sha": "0bd2f79d60ae980cf1fcbb546b5c16a73e59a64c",
+      "head": {
+        "ref": "audit/io-status-3d-palette-ownership",
+        "sha": "7afb610f8f858a85d955a1176cfe682d26ee7b26"
+      },
+      "base": {
+        "ref": "main",
+        "sha": "089cfc0f2a0dfd4466c964fcd13ae4406681cabf"
+      },
+      "url": "https://github.com/79cbd8hmgj-wq/pokeplatinum-legacy/pull/90"
+    },
+    {
+      "number": 91,
+      "title": "IO-STATUS: verify battle palette ownership and define untextured 3D route",
+      "state": "closed",
+      "draft": false,
+      "merged_at": "2026-10-09T18:14:44Z",
+      "merge_commit_sha": "b3a4f8a75ec86785efb69ecab34a645fc0b61baa",
+      "head": {
+        "ref": "audit/io-status-palette-free-render-decision",
+        "sha": "10c8610094a66ba9bb1eff979f11eb4dc4859004"
+      },
+      "base": {
+        "ref": "main",
+        "sha": "0bd2f79d60ae980cf1fcbb546b5c16a73e59a64c"
+      },
+      "url": "https://github.com/79cbd8hmgj-wq/pokeplatinum-legacy/pull/91"
+    },
+    {
+      "number": 92,
+      "title": "IO-STATUS: untextured 3D confusion indicator pilot",
+      "state": "closed",
+      "draft": false,
+      "merged_at": "2026-10-09T21:10:42Z",
+      "merge_commit_sha": "98b550a1fe7b6da6d317d753f6fa4cf10bb94dec",
+      "head": {
+        "ref": "feature/io-status-confusion-overlay",
+        "sha": "f4b1fd81a0adcb97871f04113e77888978bd86fe"
+      },
+      "base": {
+        "ref": "main",
+        "sha": "43cc4717ef11b804cf616d82257c000b869dbc11"
+      },
+      "url": "https://github.com/79cbd8hmgj-wq/pokeplatinum-legacy/pull/92"
+    },
+    {
+      "number": 93,
+      "title": "Opal donor library: HGSS follower-sheet exporter, identity map and coverage checks",
+      "state": "closed",
+      "draft": false,
+      "merged_at": "2026-10-09T21:05:25Z",
+      "merge_commit_sha": "ef207c1773b3b9a0e326a8f2a4751ba880f320a7",
+      "head": {
+        "ref": "prep/io-fol-sheets-bounded-pilot",
+        "sha": "4d4b66f9c8b1eb77891f5cf99df01b3b0a4305e7"
+      },
+      "base": {
+        "ref": "main",
+        "sha": "43cc4717ef11b804cf616d82257c000b869dbc11"
+      },
+      "url": "https://github.com/79cbd8hmgj-wq/pokeplatinum-legacy/pull/93"
+    },
+    {
+      "number": 94,
+      "title": "Fix G7 validators falsely rejecting later Opal development",
+      "state": "closed",
+      "draft": false,
+      "merged_at": "2026-10-09T20:59:48Z",
+      "merge_commit_sha": "43cc4717ef11b804cf616d82257c000b869dbc11",
+      "head": {
+        "ref": "fix/g7-validator-historical-closure-scope",
+        "sha": "a9064cd685d151b96a0ac213b585bd9f5bc5717b"
+      },
+      "base": {
+        "ref": "main",
+        "sha": "b3a4f8a75ec86785efb69ecab34a645fc0b61baa"
+      },
+      "url": "https://github.com/79cbd8hmgj-wq/pokeplatinum-legacy/pull/94"
+    },
+    {
+      "number": 95,
+      "title": "Preserve remaining DS donor framework without overriding newer Ranger fixes",
+      "state": "closed",
+      "draft": false,
+      "merged_at": null,
+      "merge_commit_sha": null,
+      "head": {
+        "ref": "rescue/ds-donor-framework-unique-files",
+        "sha": "ebc7adb61ca067b56ef6db40f49f83035adca940"
+      },
+      "base": {
+        "ref": "main",
+        "sha": "43cc4717ef11b804cf616d82257c000b869dbc11"
+      },
+      "url": "https://github.com/79cbd8hmgj-wq/pokeplatinum-legacy/pull/95"
+    },
+    {
+      "number": 96,
+      "title": "Restore unique DS donor inventory and PMD Sky tooling from superseded PR #62",
+      "state": "closed",
+      "draft": false,
+      "merged_at": "2026-10-09T21:06:52Z",
+      "merge_commit_sha": "6584ac162ca5f8d9fd0c3c75351a3f2dcb5fa00c",
+      "head": {
+        "ref": "fix/restore-ds-donor-inventory",
+        "sha": "652ab0978a7045c02811517163ea3dd7d22c345c"
+      },
+      "base": {
+        "ref": "main",
+        "sha": "43cc4717ef11b804cf616d82257c000b869dbc11"
+      },
+      "url": "https://github.com/79cbd8hmgj-wq/pokeplatinum-legacy/pull/96"
+    },
+    {
+      "number": 97,
+      "title": "feat(Opal): S2-D animated terrains (water, ice, Distortion World, cave) + S2-E validation",
+      "state": "closed",
+      "draft": false,
+      "merged_at": "2026-10-09T21:56:57Z",
+      "merge_commit_sha": "fd032898d4e15059bb170f81b04b0d5133a3ddcb",
+      "head": {
+        "ref": "feat/io-pal-cycle-s2d-terrains",
+        "sha": "a99c02536a640a40de5fd79defa3c512da5c2a23"
+      },
+      "base": {
+        "ref": "main",
+        "sha": "98b550a1fe7b6da6d317d753f6fa4cf10bb94dec"
+      },
+      "url": "https://github.com/79cbd8hmgj-wq/pokeplatinum-legacy/pull/97"
+    },
+    {
+      "number": 98,
+      "title": "docs(Opal): preserve post-S2 visual donor audit and bounded forest plan",
+      "state": "closed",
+      "draft": false,
+      "merged_at": "2026-10-09T22:08:40Z",
+      "merge_commit_sha": "85304fdc53393b3a3c18c0b06230dc34ca9930c4",
+      "head": {
+        "ref": "docs/opal-visual-donor-roadmap-20261009",
+        "sha": "d806f238f94912d6b1f76ed3b4ebac1c8df3d291"
+      },
+      "base": {
+        "ref": "main",
+        "sha": "fd032898d4e15059bb170f81b04b0d5133a3ddcb"
+      },
+      "url": "https://github.com/79cbd8hmgj-wq/pokeplatinum-legacy/pull/98"
+    },
+    {
+      "number": 99,
+      "title": "docs(Opal): record V01 foliage no-go and advance V02",
+      "state": "closed",
+      "draft": false,
+      "merged_at": "2026-10-09T22:29:47Z",
+      "merge_commit_sha": "7443b9293d7edc53bae398af8ed49cbeb611d5b0",
+      "head": {
+        "ref": "claude/forest-foliage-feasibility-3e06eo",
+        "sha": "9947db30df2a0c43039859298376de997b0a82d5"
+      },
+      "base": {
+        "ref": "main",
+        "sha": "85304fdc53393b3a3c18c0b06230dc34ca9930c4"
+      },
+      "url": "https://github.com/79cbd8hmgj-wq/pokeplatinum-legacy/pull/99"
+    },
+    {
+      "number": 100,
+      "title": "docs(Opal): V02 HGSS forest material audit — stump-decal first candidate",
+      "state": "open",
+      "draft": false,
+      "merged_at": null,
+      "merge_commit_sha": null,
+      "head": {
+        "ref": "claude/opal-v02-forest-audit-l03pt9",
+        "sha": "104b1092832b2b46c3ad773a4417344ef01bcc65"
+      },
+      "base": {
+        "ref": "main",
+        "sha": "7443b9293d7edc53bae398af8ed49cbeb611d5b0"
+      },
+      "url": "https://github.com/79cbd8hmgj-wq/pokeplatinum-legacy/pull/100"
+    },
+    {
+      "number": 101,
+      "title": "visual(AV1): animated battle presentation batch",
+      "state": "closed",
+      "draft": false,
+      "merged_at": "2026-10-09T23:11:06Z",
+      "merge_commit_sha": "e91ee1034f107788af967667dce2eb9c6e3829a2",
+      "head": {
+        "ref": "claude/pokemon-opal-av1-battle-npmglk",
+        "sha": "2e697dfd27ac26204009b7152721b1527d4ce613"
+      },
+      "base": {
+        "ref": "main",
+        "sha": "7443b9293d7edc53bae398af8ed49cbeb611d5b0"
+      },
+      "url": "https://github.com/79cbd8hmgj-wq/pokeplatinum-legacy/pull/101"
+    },
+    {
+      "number": 102,
+      "title": "visual(AV2): animated environmental presentation (lake water, waterfalls, Galactic machinery, Distortion World cliffs)",
+      "state": "closed",
+      "draft": false,
+      "merged_at": "2026-10-10T00:02:51Z",
+      "merge_commit_sha": "3528ad359de86ba25c392ab41e66f182226a1575",
+      "head": {
+        "ref": "claude/pokemon-opal-env-animations-ycztwy",
+        "sha": "4764288b7c0a86052c3899f1d2afe768758db370"
+      },
+      "base": {
+        "ref": "main",
+        "sha": "e91ee1034f107788af967667dce2eb9c6e3829a2"
+      },
+      "url": "https://github.com/79cbd8hmgj-wq/pokeplatinum-legacy/pull/102"
+    },
+    {
+      "number": 103,
+      "title": "visual(AV3): animate Start and Bag menu focus indicators",
+      "state": "closed",
+      "draft": false,
+      "merged_at": "2026-10-10T00:02:55Z",
+      "merge_commit_sha": "1800c65e9bb004c43b10298005a0682a4d15c9b5",
+      "head": {
+        "ref": "visual/av3-start-bag-focus-20261009",
+        "sha": "526d3dd6a36c389cb2ff39d8e19c5960e8720d80"
+      },
+      "base": {
+        "ref": "main",
+        "sha": "e91ee1034f107788af967667dce2eb9c6e3829a2"
+      },
+      "url": "https://github.com/79cbd8hmgj-wq/pokeplatinum-legacy/pull/103"
+    },
+    {
+      "number": 104,
+      "title": "visual(AV3-B): animate Party menu selection cursor",
+      "state": "closed",
+      "draft": false,
+      "merged_at": "2026-10-10T00:21:04Z",
+      "merge_commit_sha": "0ab9d81c01ad5db62413bc8d62d4c470c4eca5a8",
+      "head": {
+        "ref": "visual/av3-party-focus-20261009",
+        "sha": "8578a52f048935931e8c56e0423a34430eff7ab5"
+      },
+      "base": {
+        "ref": "main",
+        "sha": "1800c65e9bb004c43b10298005a0682a4d15c9b5"
+      },
+      "url": "https://github.com/79cbd8hmgj-wq/pokeplatinum-legacy/pull/104"
+    },
+    {
+      "number": 105,
+      "title": "visual(AV3-C): coordinated Bag and Party entry transitions",
+      "state": "closed",
+      "draft": false,
+      "merged_at": "2026-10-10T00:31:45Z",
+      "merge_commit_sha": "3f94034bf0da6173d1677b215d26e05daad46e1b",
+      "head": {
+        "ref": "visual/av3c-menu-entrance-20261009",
+        "sha": "35553fcbee9e072c5c11d24398e33a85e1de9de9"
+      },
+      "base": {
+        "ref": "main",
+        "sha": "0ab9d81c01ad5db62413bc8d62d4c470c4eca5a8"
+      },
+      "url": "https://github.com/79cbd8hmgj-wq/pokeplatinum-legacy/pull/105"
+    },
+    {
+      "number": 106,
+      "title": "design(Opal): MO1 modern Bag UX and presentation specification",
+      "state": "closed",
+      "draft": false,
+      "merged_at": null,
+      "merge_commit_sha": "e20a6ffc554352b6990afc5223b6737c2e5b6554",
+      "head": {
+        "ref": "design/mo1-bag-2026-overhaul",
+        "sha": "e8ba1f20c72fdf0ecf4f17cf4b3e735fb6c7835a"
+      },
+      "base": {
+        "ref": "main",
+        "sha": "3f94034bf0da6173d1677b215d26e05daad46e1b"
+      },
+      "url": "https://github.com/79cbd8hmgj-wq/pokeplatinum-legacy/pull/106"
+    },
+    {
+      "number": 107,
+      "title": "docs(Opal): MO1 Bag redesign scope and implementation contract",
+      "state": "closed",
+      "draft": false,
+      "merged_at": "2026-10-10T01:02:00Z",
+      "merge_commit_sha": "96701f62a4c4e6f4424de4fb01f7c3424acfae93",
+      "head": {
+        "ref": "docs/mo1-bag-redesign-spec-20261009",
+        "sha": "959bdda8046a18f1891cbb196995504e5451ebb9"
+      },
+      "base": {
+        "ref": "main",
+        "sha": "3f94034bf0da6173d1677b215d26e05daad46e1b"
+      },
+      "url": "https://github.com/79cbd8hmgj-wq/pokeplatinum-legacy/pull/107"
+    },
+    {
+      "number": 108,
+      "title": "feat(Opal): MO1-1 Bag V3 asset pipeline (implementation groundwork)",
+      "state": "closed",
+      "draft": false,
+      "merged_at": "2026-10-10T12:39:47Z",
+      "merge_commit_sha": "4258a1a9b490580ebb182290f7b865df5dea1bcd",
+      "head": {
+        "ref": "feat/mo1-bag-v3-asset-pipeline",
+        "sha": "300d55dda37718539a4095b9df8afdae8a40fe3b"
+      },
+      "base": {
+        "ref": "main",
+        "sha": "96701f62a4c4e6f4424de4fb01f7c3424acfae93"
+      },
+      "url": "https://github.com/79cbd8hmgj-wq/pokeplatinum-legacy/pull/108"
+    },
+    {
+      "number": 109,
+      "title": "feat(Opal): UI-01A Pokédex contract and first V3 palette pass",
+      "state": "open",
+      "draft": true,
+      "merged_at": null,
+      "merge_commit_sha": "eb7e0c54cc9be51c3d7ea2906b3e13ee96c34030",
+      "head": {
+        "ref": "docs/ui01a-pokedex-contract",
+        "sha": "dbde25c1fd46e9f01e17be20ee82d8eaa74fa225"
+      },
+      "base": {
+        "ref": "main",
+        "sha": "96701f62a4c4e6f4424de4fb01f7c3424acfae93"
+      },
+      "url": "https://github.com/79cbd8hmgj-wq/pokeplatinum-legacy/pull/109"
+    },
+    {
+      "number": 110,
+      "title": "feat(Opal): B1 advanced cinematic battle presentation foundation",
+      "state": "closed",
+      "draft": false,
+      "merged_at": "2026-10-12T08:46:12Z",
+      "merge_commit_sha": "6b1ee43a7b40bd8ee7f5e7198e50e290ab660646",
+      "head": {
+        "ref": "feat/b1-opal-cinematic-battle-foundation",
+        "sha": "48095e86cfde917e210ad9736ce305a387e0ccf3"
+      },
+      "base": {
+        "ref": "main",
+        "sha": "4258a1a9b490580ebb182290f7b865df5dea1bcd"
+      },
+      "url": "https://github.com/79cbd8hmgj-wq/pokeplatinum-legacy/pull/110"
+    },
+    {
+      "number": 111,
+      "title": "feat(Opal B9): P0 everyday-move cinematics (19 early moves, cross-pool assets)",
+      "state": "closed",
+      "draft": false,
+      "merged_at": "2026-10-12T09:49:51Z",
+      "merge_commit_sha": "c5a9cdb8451b66d9aab2704306aa13ba470ae469",
+      "head": {
+        "ref": "claude/pokemon-opal-b9-t63961",
+        "sha": "12aa97eb05aefd5c490ad4560e3e0bab08a08d32"
+      },
+      "base": {
+        "ref": "main",
+        "sha": "6b1ee43a7b40bd8ee7f5e7198e50e290ab660646"
+      },
+      "url": "https://github.com/79cbd8hmgj-wq/pokeplatinum-legacy/pull/111"
+    },
+    {
+      "number": 112,
+      "title": "Opal DAU1: universal donor asset unlock (tooling only)",
+      "state": "closed",
+      "draft": false,
+      "merged_at": "2026-10-12T10:45:17Z",
+      "merge_commit_sha": "76bbdbb8473431687a215d549f6f0a5c4e9ea8bf",
+      "head": {
+        "ref": "claude/pokemon-opal-dau1-unlock-hz2m5f",
+        "sha": "38bd426e835c651d96d421ea9d775bfcaaf94ade"
+      },
+      "base": {
+        "ref": "main",
+        "sha": "c5a9cdb8451b66d9aab2704306aa13ba470ae469"
+      },
+      "url": "https://github.com/79cbd8hmgj-wq/pokeplatinum-legacy/pull/112"
+    },
+    {
+      "number": 113,
+      "title": "Opal DAU2: P1/P2 candidate matrix, provisional 33-move recipes, HGSS labels, SPL emitter research (tooling only)",
+      "state": "open",
+      "draft": true,
+      "merged_at": null,
+      "merge_commit_sha": "b5cf955f69215fed1860fe340bd0942762a43e01",
+      "head": {
+        "ref": "claude/pokemon-opal-dau2-kjst3j",
+        "sha": "8abed71bad856e75e540c4dce4230bc9068d4dee"
+      },
+      "base": {
+        "ref": "main",
+        "sha": "76bbdbb8473431687a215d549f6f0a5c4e9ea8bf"
+      },
+      "url": "https://github.com/79cbd8hmgj-wq/pokeplatinum-legacy/pull/113"
+    },
+    {
+      "number": 114,
+      "title": "WIP(Opal B9): five-move engine audit + first Metal Claw choreography proof",
+      "state": "open",
+      "draft": true,
+      "merged_at": null,
+      "merge_commit_sha": "2fe5fd16c1f707e6f3ec7b9dce4eaa663f3d1efa",
+      "head": {
+        "ref": "feat/opal-b9-prototype-gates",
+        "sha": "d9d6f16d9dc038f04f5c54a5fe176f901fd525ef"
+      },
+      "base": {
+        "ref": "claude/pokemon-opal-dau2-kjst3j",
+        "sha": "8abed71bad856e75e540c4dce4230bc9068d4dee"
+      },
+      "url": "https://github.com/79cbd8hmgj-wq/pokeplatinum-legacy/pull/114"
+    }
+  ]
+}

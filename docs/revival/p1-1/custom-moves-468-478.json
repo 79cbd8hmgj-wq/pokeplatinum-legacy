@@ -1,0 +1,281 @@
+{
+  "baseline": "76bbdbb8473431687a215d549f6f0a5c4e9ea8bf",
+  "scope": "Created move basic fields and enum; not effects/distribution/runtime",
+  "records": [
+    {
+      "id": 468,
+      "path": "res/moves/static_strike/data.json",
+      "expected": {
+        "name": "Static Strike",
+        "power": 85,
+        "accuracy": 100,
+        "pp": 15,
+        "type": "TYPE_ELECTRIC",
+        "class": "CLASS_PHYSICAL",
+        "contact": true,
+        "enum": "MOVE_STATIC_STRIKE"
+      },
+      "actual": {
+        "name": "Static Strike",
+        "power": 85,
+        "accuracy": 100,
+        "pp": 15,
+        "type": "TYPE_ELECTRIC",
+        "class": "CLASS_PHYSICAL",
+        "contact": true,
+        "enum": "MOVE_STATIC_STRIKE"
+      },
+      "mismatches": []
+    },
+    {
+      "id": 469,
+      "path": "res/moves/frost_rush/data.json",
+      "expected": {
+        "name": "Frost Rush",
+        "power": 80,
+        "accuracy": 100,
+        "pp": 15,
+        "type": "TYPE_ICE",
+        "class": "CLASS_PHYSICAL",
+        "contact": true,
+        "enum": "MOVE_FROST_RUSH"
+      },
+      "actual": {
+        "name": "Frost Rush",
+        "power": 80,
+        "accuracy": 100,
+        "pp": 15,
+        "type": "TYPE_ICE",
+        "class": "CLASS_PHYSICAL",
+        "contact": true,
+        "enum": "MOVE_FROST_RUSH"
+      },
+      "mismatches": []
+    },
+    {
+      "id": 470,
+      "path": "res/moves/aura_burst/data.json",
+      "expected": {
+        "name": "Aura Burst",
+        "power": 70,
+        "accuracy": 100,
+        "pp": 15,
+        "type": "TYPE_FIGHTING",
+        "class": "CLASS_SPECIAL",
+        "contact": false,
+        "enum": "MOVE_AURA_BURST"
+      },
+      "actual": {
+        "name": "Aura Burst",
+        "power": 70,
+        "accuracy": 100,
+        "pp": 15,
+        "type": "TYPE_FIGHTING",
+        "class": "CLASS_SPECIAL",
+        "contact": false,
+        "enum": "MOVE_AURA_BURST"
+      },
+      "mismatches": []
+    },
+    {
+      "id": 471,
+      "path": "res/moves/dragon_swipe/data.json",
+      "expected": {
+        "name": "Dragon Swipe",
+        "power": 60,
+        "accuracy": 100,
+        "pp": 20,
+        "type": "TYPE_DRAGON",
+        "class": "CLASS_PHYSICAL",
+        "contact": true,
+        "enum": "MOVE_DRAGON_SWIPE"
+      },
+      "actual": {
+        "name": "Dragon Swipe",
+        "power": 60,
+        "accuracy": 100,
+        "pp": 20,
+        "type": "TYPE_DRAGON",
+        "class": "CLASS_PHYSICAL",
+        "contact": true,
+        "enum": "MOVE_DRAGON_SWIPE"
+      },
+      "mismatches": []
+    },
+    {
+      "id": 472,
+      "path": "res/moves/metal_ray/data.json",
+      "expected": {
+        "name": "Metal Ray",
+        "power": 50,
+        "accuracy": 100,
+        "pp": 25,
+        "type": "TYPE_STEEL",
+        "class": "CLASS_SPECIAL",
+        "contact": false,
+        "enum": "MOVE_METAL_RAY"
+      },
+      "actual": {
+        "name": "Metal Ray",
+        "power": 50,
+        "accuracy": 100,
+        "pp": 25,
+        "type": "TYPE_STEEL",
+        "class": "CLASS_SPECIAL",
+        "contact": false,
+        "enum": "MOVE_METAL_RAY"
+      },
+      "mismatches": []
+    },
+    {
+      "id": 473,
+      "path": "res/moves/riptide_rush/data.json",
+      "expected": {
+        "name": "Riptide Rush",
+        "power": 65,
+        "accuracy": 100,
+        "pp": 20,
+        "type": "TYPE_WATER",
+        "class": "CLASS_PHYSICAL",
+        "contact": true,
+        "enum": "MOVE_RIPTIDE_RUSH"
+      },
+      "actual": {
+        "name": "Riptide Rush",
+        "power": 65,
+        "accuracy": 100,
+        "pp": 20,
+        "type": "TYPE_WATER",
+        "class": "CLASS_PHYSICAL",
+        "contact": true,
+        "enum": "MOVE_RIPTIDE_RUSH"
+      },
+      "mismatches": []
+    },
+    {
+      "id": 474,
+      "path": "res/moves/mind_strike/data.json",
+      "expected": {
+        "name": "Mind Strike",
+        "power": 55,
+        "accuracy": 100,
+        "pp": 20,
+        "type": "TYPE_PSYCHIC",
+        "class": "CLASS_PHYSICAL",
+        "contact": true,
+        "enum": "MOVE_MIND_STRIKE"
+      },
+      "actual": {
+        "name": "Mind Strike",
+        "power": 55,
+        "accuracy": 100,
+        "pp": 20,
+        "type": "TYPE_PSYCHIC",
+        "class": "CLASS_PHYSICAL",
+        "contact": true,
+        "enum": "MOVE_MIND_STRIKE"
+      },
+      "mismatches": []
+    },
+    {
+      "id": 475,
+      "path": "res/moves/dread_wave/data.json",
+      "expected": {
+        "name": "Dread Wave",
+        "power": 60,
+        "accuracy": 100,
+        "pp": 20,
+        "type": "TYPE_DARK",
+        "class": "CLASS_SPECIAL",
+        "contact": false,
+        "enum": "MOVE_DREAD_WAVE"
+      },
+      "actual": {
+        "name": "Dread Wave",
+        "power": 60,
+        "accuracy": 100,
+        "pp": 20,
+        "type": "TYPE_DARK",
+        "class": "CLASS_SPECIAL",
+        "contact": false,
+        "enum": "MOVE_DREAD_WAVE"
+      },
+      "mismatches": []
+    },
+    {
+      "id": 476,
+      "path": "res/moves/spirit_wisp/data.json",
+      "expected": {
+        "name": "Spirit Wisp",
+        "power": 50,
+        "accuracy": 100,
+        "pp": 25,
+        "type": "TYPE_GHOST",
+        "class": "CLASS_SPECIAL",
+        "contact": false,
+        "enum": "MOVE_SPIRIT_WISP"
+      },
+      "actual": {
+        "name": "Spirit Wisp",
+        "power": 50,
+        "accuracy": 100,
+        "pp": 25,
+        "type": "TYPE_GHOST",
+        "class": "CLASS_SPECIAL",
+        "contact": false,
+        "enum": "MOVE_SPIRIT_WISP"
+      },
+      "mismatches": []
+    },
+    {
+      "id": 477,
+      "path": "res/moves/resonant_slash/data.json",
+      "expected": {
+        "name": "Resonant Slash",
+        "power": 60,
+        "accuracy": 100,
+        "pp": 20,
+        "type": "TYPE_BUG",
+        "class": "CLASS_PHYSICAL",
+        "contact": true,
+        "enum": "MOVE_RESONANT_SLASH"
+      },
+      "actual": {
+        "name": "Resonant Slash",
+        "power": 60,
+        "accuracy": 100,
+        "pp": 20,
+        "type": "TYPE_BUG",
+        "class": "CLASS_PHYSICAL",
+        "contact": true,
+        "enum": "MOVE_RESONANT_SLASH"
+      },
+      "mismatches": []
+    },
+    {
+      "id": 478,
+      "path": "res/moves/solar_petal/data.json",
+      "expected": {
+        "name": "Solar Petal",
+        "power": 100,
+        "accuracy": 100,
+        "pp": 10,
+        "type": "TYPE_GRASS",
+        "class": "CLASS_PHYSICAL",
+        "contact": true,
+        "enum": "MOVE_SOLAR_PETAL"
+      },
+      "actual": {
+        "name": "Solar Petal",
+        "power": 100,
+        "accuracy": 100,
+        "pp": 10,
+        "type": "TYPE_GRASS",
+        "class": "CLASS_PHYSICAL",
+        "contact": true,
+        "enum": "MOVE_SOLAR_PETAL"
+      },
+      "mismatches": []
+    }
+  ]
+}

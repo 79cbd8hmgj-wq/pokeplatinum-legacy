@@ -1,0 +1,30 @@
+{
+  "baseline": "76bbdbb8473431687a215d549f6f0a5c4e9ea8bf",
+  "scope": "C1 target-field comparison only",
+  "records": [
+    {
+      "move": "Poison Gas",
+      "path": "res/moves/poison_gas/data.json",
+      "target": {
+        "accuracy": 90
+      },
+      "actual": {
+        "accuracy": 90
+      },
+      "mismatches": []
+    },
+    {
+      "move": "Future Sight",
+      "path": "res/moves/future_sight/data.json",
+      "target": {
+        "power": 100,
+        "accuracy": 100
+      },
+      "actual": {
+        "power": 100,
+        "accuracy": 100
+      },
+      "mismatches": []
+    }
+  ]
+}

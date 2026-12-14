@@ -1,0 +1,283 @@
+{
+  "baseline": "76bbdbb8473431687a215d549f6f0a5c4e9ea8bf",
+  "scope": "Created move basic fields and enum; not effects/distribution/runtime",
+  "records": [
+    {
+      "id": 479,
+      "path": "res/moves/vine_snare/data.json",
+      "expected": {
+        "name": "Vine Snare",
+        "power": 65,
+        "accuracy": 100,
+        "pp": 15,
+        "type": "TYPE_GRASS",
+        "class": "CLASS_PHYSICAL",
+        "contact": true,
+        "enum": "MOVE_VINE_SNARE"
+      },
+      "actual": {
+        "name": "Vine Snare",
+        "power": 65,
+        "accuracy": 100,
+        "pp": 15,
+        "type": "TYPE_GRASS",
+        "class": "CLASS_PHYSICAL",
+        "contact": true,
+        "enum": "MOVE_VINE_SNARE"
+      },
+      "mismatches": []
+    },
+    {
+      "id": 480,
+      "path": "res/moves/luminous_current/data.json",
+      "expected": {
+        "name": "Luminous Current",
+        "power": 60,
+        "accuracy": 100,
+        "pp": 15,
+        "type": "TYPE_WATER",
+        "class": "CLASS_SPECIAL",
+        "contact": false,
+        "enum": "MOVE_LUMINOUS_CURRENT"
+      },
+      "actual": {
+        "name": "Luminous Current",
+        "power": 60,
+        "accuracy": 100,
+        "pp": 15,
+        "type": "TYPE_WATER",
+        "class": "CLASS_SPECIAL",
+        "contact": false,
+        "enum": "MOVE_LUMINOUS_CURRENT"
+      },
+      "mismatches": []
+    },
+    {
+      "id": 481,
+      "path": "res/moves/soul_siphon/data.json",
+      "expected": {
+        "name": "Soul Siphon",
+        "power": 60,
+        "accuracy": 100,
+        "pp": 10,
+        "type": "TYPE_GHOST",
+        "class": "CLASS_SPECIAL",
+        "contact": false,
+        "enum": "MOVE_SOUL_SIPHON"
+      },
+      "actual": {
+        "name": "Soul Siphon",
+        "power": 60,
+        "accuracy": 100,
+        "pp": 10,
+        "type": "TYPE_GHOST",
+        "class": "CLASS_SPECIAL",
+        "contact": false,
+        "enum": "MOVE_SOUL_SIPHON"
+      },
+      "mismatches": []
+    },
+    {
+      "id": 482,
+      "path": "res/moves/pollen_pulse/data.json",
+      "expected": {
+        "name": "Pollen Pulse",
+        "power": 55,
+        "accuracy": 100,
+        "pp": 15,
+        "type": "TYPE_GRASS",
+        "class": "CLASS_SPECIAL",
+        "contact": false,
+        "enum": "MOVE_POLLEN_PULSE"
+      },
+      "actual": {
+        "name": "Pollen Pulse",
+        "power": 55,
+        "accuracy": 100,
+        "pp": 15,
+        "type": "TYPE_GRASS",
+        "class": "CLASS_SPECIAL",
+        "contact": false,
+        "enum": "MOVE_POLLEN_PULSE"
+      },
+      "mismatches": []
+    },
+    {
+      "id": 483,
+      "path": "res/moves/earthen_bash/data.json",
+      "expected": {
+        "name": "Earthen Bash",
+        "power": 70,
+        "accuracy": 100,
+        "pp": 15,
+        "type": "TYPE_GROUND",
+        "class": "CLASS_PHYSICAL",
+        "contact": true,
+        "enum": "MOVE_EARTHEN_BASH"
+      },
+      "actual": {
+        "name": "Earthen Bash",
+        "power": 70,
+        "accuracy": 100,
+        "pp": 15,
+        "type": "TYPE_GROUND",
+        "class": "CLASS_PHYSICAL",
+        "contact": true,
+        "enum": "MOVE_EARTHEN_BASH"
+      },
+      "mismatches": []
+    },
+    {
+      "id": 484,
+      "path": "res/moves/scrap_guard/data.json",
+      "expected": {
+        "name": "Scrap Guard",
+        "power": 0,
+        "accuracy": null,
+        "pp": 10,
+        "type": "TYPE_STEEL",
+        "class": "CLASS_STATUS",
+        "contact": false,
+        "enum": "MOVE_SCRAP_GUARD"
+      },
+      "actual": {
+        "name": "Scrap Guard",
+        "power": 0,
+        "accuracy": 0,
+        "pp": 10,
+        "type": "TYPE_STEEL",
+        "class": "CLASS_STATUS",
+        "contact": false,
+        "enum": "MOVE_SCRAP_GUARD"
+      },
+      "mismatches": [
+        "accuracy"
+      ]
+    },
+    {
+      "id": 485,
+      "path": "res/moves/magnet_volley/data.json",
+      "expected": {
+        "name": "Magnet Volley",
+        "power": 25,
+        "accuracy": 100,
+        "pp": 10,
+        "type": "TYPE_STEEL",
+        "class": "CLASS_SPECIAL",
+        "contact": false,
+        "enum": "MOVE_MAGNET_VOLLEY"
+      },
+      "actual": {
+        "name": "Magnet Volley",
+        "power": 25,
+        "accuracy": 100,
+        "pp": 10,
+        "type": "TYPE_STEEL",
+        "class": "CLASS_SPECIAL",
+        "contact": false,
+        "enum": "MOVE_MAGNET_VOLLEY"
+      },
+      "mismatches": []
+    },
+    {
+      "id": 486,
+      "path": "res/moves/soul_grip/data.json",
+      "expected": {
+        "name": "Soul Grip",
+        "power": 70,
+        "accuracy": 100,
+        "pp": 15,
+        "type": "TYPE_GHOST",
+        "class": "CLASS_PHYSICAL",
+        "contact": true,
+        "enum": "MOVE_SOUL_GRIP"
+      },
+      "actual": {
+        "name": "Soul Grip",
+        "power": 70,
+        "accuracy": 100,
+        "pp": 15,
+        "type": "TYPE_GHOST",
+        "class": "CLASS_PHYSICAL",
+        "contact": true,
+        "enum": "MOVE_SOUL_GRIP"
+      },
+      "mismatches": []
+    },
+    {
+      "id": 487,
+      "path": "res/moves/stalk_slash/data.json",
+      "expected": {
+        "name": "Stalk Slash",
+        "power": 60,
+        "accuracy": 100,
+        "pp": 15,
+        "type": "TYPE_FIGHTING",
+        "class": "CLASS_PHYSICAL",
+        "contact": true,
+        "enum": "MOVE_STALK_SLASH"
+      },
+      "actual": {
+        "name": "Stalk Slash",
+        "power": 60,
+        "accuracy": 100,
+        "pp": 15,
+        "type": "TYPE_FIGHTING",
+        "class": "CLASS_PHYSICAL",
+        "contact": true,
+        "enum": "MOVE_STALK_SLASH"
+      },
+      "mismatches": []
+    },
+    {
+      "id": 488,
+      "path": "res/moves/cursed_stitch/data.json",
+      "expected": {
+        "name": "Cursed Stitch",
+        "power": 75,
+        "accuracy": 100,
+        "pp": 15,
+        "type": "TYPE_GHOST",
+        "class": "CLASS_PHYSICAL",
+        "contact": true,
+        "enum": "MOVE_CURSED_STITCH"
+      },
+      "actual": {
+        "name": "Cursed Stitch",
+        "power": 75,
+        "accuracy": 100,
+        "pp": 15,
+        "type": "TYPE_GHOST",
+        "class": "CLASS_PHYSICAL",
+        "contact": true,
+        "enum": "MOVE_CURSED_STITCH"
+      },
+      "mismatches": []
+    },
+    {
+      "id": 489,
+      "path": "res/moves/star_jab/data.json",
+      "expected": {
+        "name": "Star Jab",
+        "power": 65,
+        "accuracy": 100,
+        "pp": 15,
+        "type": "TYPE_BUG",
+        "class": "CLASS_PHYSICAL",
+        "contact": true,
+        "enum": "MOVE_STAR_JAB"
+      },
+      "actual": {
+        "name": "Star Jab",
+        "power": 65,
+        "accuracy": 100,
+        "pp": 15,
+        "type": "TYPE_BUG",
+        "class": "CLASS_PHYSICAL",
+        "contact": true,
+        "enum": "MOVE_STAR_JAB"
+      },
+      "mismatches": []
+    }
+  ]
+}
