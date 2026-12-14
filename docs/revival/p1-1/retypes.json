@@ -1,0 +1,414 @@
+{
+  "baseline": "76bbdbb8473431687a215d549f6f0a5c4e9ea8bf",
+  "scope": "17 retype type checks; stats/abilities recorded but not independently checked here",
+  "records": [
+    {
+      "species": "blastoise",
+      "expected": [
+        "TYPE_WATER",
+        "TYPE_GROUND"
+      ],
+      "actual": [
+        "TYPE_WATER",
+        "TYPE_GROUND"
+      ],
+      "stats": {
+        "hp": 79,
+        "attack": 83,
+        "defense": 110,
+        "speed": 63,
+        "special_attack": 90,
+        "special_defense": 105
+      },
+      "abilities": [
+        "ABILITY_TORRENT",
+        "ABILITY_NONE"
+      ],
+      "status": "MATCH"
+    },
+    {
+      "species": "raichu",
+      "expected": [
+        "TYPE_ELECTRIC",
+        "TYPE_STEEL"
+      ],
+      "actual": [
+        "TYPE_ELECTRIC",
+        "TYPE_STEEL"
+      ],
+      "stats": {
+        "hp": 60,
+        "attack": 70,
+        "defense": 75,
+        "speed": 90,
+        "special_attack": 100,
+        "special_defense": 80
+      },
+      "abilities": [
+        "ABILITY_STATIC",
+        "ABILITY_NONE"
+      ],
+      "status": "MATCH"
+    },
+    {
+      "species": "psyduck",
+      "expected": [
+        "TYPE_WATER",
+        "TYPE_PSYCHIC"
+      ],
+      "actual": [
+        "TYPE_WATER",
+        "TYPE_PSYCHIC"
+      ],
+      "stats": {
+        "hp": 50,
+        "attack": 52,
+        "defense": 48,
+        "speed": 55,
+        "special_attack": 65,
+        "special_defense": 50
+      },
+      "abilities": [
+        "ABILITY_DAMP",
+        "ABILITY_CLOUD_NINE"
+      ],
+      "status": "MATCH"
+    },
+    {
+      "species": "golduck",
+      "expected": [
+        "TYPE_WATER",
+        "TYPE_PSYCHIC"
+      ],
+      "actual": [
+        "TYPE_WATER",
+        "TYPE_PSYCHIC"
+      ],
+      "stats": {
+        "hp": 80,
+        "attack": 82,
+        "defense": 78,
+        "speed": 85,
+        "special_attack": 95,
+        "special_defense": 80
+      },
+      "abilities": [
+        "ABILITY_DAMP",
+        "ABILITY_CLOUD_NINE"
+      ],
+      "status": "MATCH"
+    },
+    {
+      "species": "farfetchd",
+      "expected": [
+        "TYPE_FIGHTING",
+        "TYPE_FLYING"
+      ],
+      "actual": [
+        "TYPE_FIGHTING",
+        "TYPE_FLYING"
+      ],
+      "stats": {
+        "hp": 62,
+        "attack": 95,
+        "defense": 70,
+        "speed": 70,
+        "special_attack": 58,
+        "special_defense": 75
+      },
+      "abilities": [
+        "ABILITY_SUPER_LUCK",
+        "ABILITY_INNER_FOCUS"
+      ],
+      "status": "MATCH"
+    },
+    {
+      "species": "electabuzz",
+      "expected": [
+        "TYPE_ELECTRIC",
+        "TYPE_FIGHTING"
+      ],
+      "actual": [
+        "TYPE_ELECTRIC",
+        "TYPE_FIGHTING"
+      ],
+      "stats": {
+        "hp": 65,
+        "attack": 83,
+        "defense": 57,
+        "speed": 105,
+        "special_attack": 95,
+        "special_defense": 85
+      },
+      "abilities": [
+        "ABILITY_STATIC",
+        "ABILITY_NONE"
+      ],
+      "status": "MATCH"
+    },
+    {
+      "species": "electivire",
+      "expected": [
+        "TYPE_ELECTRIC",
+        "TYPE_FIGHTING"
+      ],
+      "actual": [
+        "TYPE_ELECTRIC",
+        "TYPE_FIGHTING"
+      ],
+      "stats": {
+        "hp": 75,
+        "attack": 123,
+        "defense": 67,
+        "speed": 95,
+        "special_attack": 95,
+        "special_defense": 85
+      },
+      "abilities": [
+        "ABILITY_MOTOR_DRIVE",
+        "ABILITY_NONE"
+      ],
+      "status": "MATCH"
+    },
+    {
+      "species": "pinsir",
+      "expected": [
+        "TYPE_BUG",
+        "TYPE_FIGHTING"
+      ],
+      "actual": [
+        "TYPE_BUG",
+        "TYPE_FIGHTING"
+      ],
+      "stats": {
+        "hp": 65,
+        "attack": 125,
+        "defense": 100,
+        "speed": 85,
+        "special_attack": 55,
+        "special_defense": 70
+      },
+      "abilities": [
+        "ABILITY_HYPER_CUTTER",
+        "ABILITY_MOLD_BREAKER"
+      ],
+      "status": "MATCH"
+    },
+    {
+      "species": "feraligatr",
+      "expected": [
+        "TYPE_WATER",
+        "TYPE_GROUND"
+      ],
+      "actual": [
+        "TYPE_WATER",
+        "TYPE_GROUND"
+      ],
+      "stats": {
+        "hp": 85,
+        "attack": 105,
+        "defense": 100,
+        "speed": 78,
+        "special_attack": 79,
+        "special_defense": 83
+      },
+      "abilities": [
+        "ABILITY_TORRENT",
+        "ABILITY_NONE"
+      ],
+      "status": "MATCH"
+    },
+    {
+      "species": "sceptile",
+      "expected": [
+        "TYPE_GRASS",
+        "TYPE_DRAGON"
+      ],
+      "actual": [
+        "TYPE_GRASS",
+        "TYPE_DRAGON"
+      ],
+      "stats": {
+        "hp": 70,
+        "attack": 85,
+        "defense": 65,
+        "speed": 120,
+        "special_attack": 105,
+        "special_defense": 85
+      },
+      "abilities": [
+        "ABILITY_OVERGROW",
+        "ABILITY_NONE"
+      ],
+      "status": "MATCH"
+    },
+    {
+      "species": "vigoroth",
+      "expected": [
+        "TYPE_NORMAL",
+        "TYPE_FIGHTING"
+      ],
+      "actual": [
+        "TYPE_NORMAL",
+        "TYPE_FIGHTING"
+      ],
+      "stats": {
+        "hp": 80,
+        "attack": 80,
+        "defense": 80,
+        "speed": 90,
+        "special_attack": 55,
+        "special_defense": 55
+      },
+      "abilities": [
+        "ABILITY_VITAL_SPIRIT",
+        "ABILITY_NONE"
+      ],
+      "status": "MATCH"
+    },
+    {
+      "species": "slaking",
+      "expected": [
+        "TYPE_NORMAL",
+        "TYPE_FIGHTING"
+      ],
+      "actual": [
+        "TYPE_NORMAL",
+        "TYPE_FIGHTING"
+      ],
+      "stats": {
+        "hp": 150,
+        "attack": 160,
+        "defense": 100,
+        "speed": 100,
+        "special_attack": 95,
+        "special_defense": 65
+      },
+      "abilities": [
+        "ABILITY_TRUANT",
+        "ABILITY_NONE"
+      ],
+      "status": "MATCH"
+    },
+    {
+      "species": "milotic",
+      "expected": [
+        "TYPE_WATER",
+        "TYPE_DRAGON"
+      ],
+      "actual": [
+        "TYPE_WATER",
+        "TYPE_DRAGON"
+      ],
+      "stats": {
+        "hp": 95,
+        "attack": 60,
+        "defense": 79,
+        "speed": 81,
+        "special_attack": 100,
+        "special_defense": 125
+      },
+      "abilities": [
+        "ABILITY_MARVEL_SCALE",
+        "ABILITY_NONE"
+      ],
+      "status": "MATCH"
+    },
+    {
+      "species": "glalie",
+      "expected": [
+        "TYPE_ICE",
+        "TYPE_STEEL"
+      ],
+      "actual": [
+        "TYPE_ICE",
+        "TYPE_STEEL"
+      ],
+      "stats": {
+        "hp": 80,
+        "attack": 90,
+        "defense": 100,
+        "speed": 50,
+        "special_attack": 70,
+        "special_defense": 90
+      },
+      "abilities": [
+        "ABILITY_INNER_FOCUS",
+        "ABILITY_ICE_BODY"
+      ],
+      "status": "MATCH"
+    },
+    {
+      "species": "shinx",
+      "expected": [
+        "TYPE_ELECTRIC",
+        "TYPE_DARK"
+      ],
+      "actual": [
+        "TYPE_ELECTRIC",
+        "TYPE_DARK"
+      ],
+      "stats": {
+        "hp": 45,
+        "attack": 65,
+        "defense": 34,
+        "speed": 45,
+        "special_attack": 40,
+        "special_defense": 34
+      },
+      "abilities": [
+        "ABILITY_RIVALRY",
+        "ABILITY_INTIMIDATE"
+      ],
+      "status": "MATCH"
+    },
+    {
+      "species": "luxio",
+      "expected": [
+        "TYPE_ELECTRIC",
+        "TYPE_DARK"
+      ],
+      "actual": [
+        "TYPE_ELECTRIC",
+        "TYPE_DARK"
+      ],
+      "stats": {
+        "hp": 60,
+        "attack": 85,
+        "defense": 49,
+        "speed": 60,
+        "special_attack": 60,
+        "special_defense": 49
+      },
+      "abilities": [
+        "ABILITY_RIVALRY",
+        "ABILITY_INTIMIDATE"
+      ],
+      "status": "MATCH"
+    },
+    {
+      "species": "luxray",
+      "expected": [
+        "TYPE_ELECTRIC",
+        "TYPE_DARK"
+      ],
+      "actual": [
+        "TYPE_ELECTRIC",
+        "TYPE_DARK"
+      ],
+      "stats": {
+        "hp": 80,
+        "attack": 120,
+        "defense": 79,
+        "speed": 70,
+        "special_attack": 95,
+        "special_defense": 79
+      },
+      "abilities": [
+        "ABILITY_RIVALRY",
+        "ABILITY_INTIMIDATE"
+      ],
+      "status": "MATCH"
+    }
+  ]
+}

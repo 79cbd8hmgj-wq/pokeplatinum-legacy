@@ -1,0 +1,192 @@
+{
+  "baseline": "76bbdbb8473431687a215d549f6f0a5c4e9ea8bf",
+  "scope": "C1 target-field comparison only",
+  "records": [
+    {
+      "move": "Mega Drain",
+      "path": "res/moves/mega_drain/data.json",
+      "target": {
+        "power": 50
+      },
+      "actual": {
+        "power": 50
+      },
+      "mismatches": []
+    },
+    {
+      "move": "Giga Drain",
+      "path": "res/moves/giga_drain/data.json",
+      "target": {
+        "power": 75
+      },
+      "actual": {
+        "power": 75
+      },
+      "mismatches": []
+    },
+    {
+      "move": "Arm Thrust",
+      "path": "res/moves/arm_thrust/data.json",
+      "target": {
+        "power": 20
+      },
+      "actual": {
+        "power": 20
+      },
+      "mismatches": []
+    },
+    {
+      "move": "Drain Punch",
+      "path": "res/moves/drain_punch/data.json",
+      "target": {
+        "power": 75,
+        "pp": 10
+      },
+      "actual": {
+        "power": 75,
+        "pp": 10
+      },
+      "mismatches": []
+    },
+    {
+      "move": "Vital Throw",
+      "path": "res/moves/vital_throw/data.json",
+      "target": {
+        "power": 80
+      },
+      "actual": {
+        "power": 80
+      },
+      "mismatches": []
+    },
+    {
+      "move": "Submission",
+      "path": "res/moves/submission/data.json",
+      "target": {
+        "power": 90,
+        "accuracy": 95
+      },
+      "actual": {
+        "power": 90,
+        "accuracy": 95
+      },
+      "mismatches": []
+    },
+    {
+      "move": "Lick",
+      "path": "res/moves/lick/data.json",
+      "target": {
+        "power": 30
+      },
+      "actual": {
+        "power": 30
+      },
+      "mismatches": []
+    },
+    {
+      "move": "Astonish",
+      "path": "res/moves/astonish/data.json",
+      "target": {
+        "power": 40
+      },
+      "actual": {
+        "power": 40
+      },
+      "mismatches": []
+    },
+    {
+      "move": "Shadow Punch",
+      "path": "res/moves/shadow_punch/data.json",
+      "target": {
+        "power": 70
+      },
+      "actual": {
+        "power": 70
+      },
+      "mismatches": []
+    },
+    {
+      "move": "Knock Off",
+      "path": "res/moves/knock_off/data.json",
+      "target": {
+        "power": 40
+      },
+      "actual": {
+        "power": 40
+      },
+      "mismatches": []
+    },
+    {
+      "move": "Thief",
+      "path": "res/moves/thief/data.json",
+      "target": {
+        "power": 60
+      },
+      "actual": {
+        "power": 60
+      },
+      "mismatches": []
+    },
+    {
+      "move": "Mud-Slap",
+      "path": "res/moves/mud_slap/data.json",
+      "target": {
+        "power": 30
+      },
+      "actual": {
+        "power": 30
+      },
+      "mismatches": []
+    },
+    {
+      "move": "Mud Bomb",
+      "path": "res/moves/mud_bomb/data.json",
+      "target": {
+        "power": 70,
+        "accuracy": 95
+      },
+      "actual": {
+        "power": 70,
+        "accuracy": 95
+      },
+      "mismatches": []
+    },
+    {
+      "move": "Ominous Wind",
+      "path": "res/moves/ominous_wind/data.json",
+      "target": {
+        "pp": 10
+      },
+      "actual": {
+        "pp": 10
+      },
+      "mismatches": []
+    },
+    {
+      "move": "Mirror Shot",
+      "path": "res/moves/mirror_shot/data.json",
+      "target": {
+        "power": 70,
+        "accuracy": 95
+      },
+      "actual": {
+        "power": 70,
+        "accuracy": 95
+      },
+      "mismatches": []
+    },
+    {
+      "move": "Tackle",
+      "path": "res/moves/tackle/data.json",
+      "target": {
+        "power": 40,
+        "accuracy": 100
+      },
+      "actual": {
+        "power": 40,
+        "accuracy": 100
+      },
+      "mismatches": []
+    }
+  ]
+}

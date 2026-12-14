@@ -1,0 +1,206 @@
+{
+  "baseline": "76bbdbb8473431687a215d549f6f0a5c4e9ea8bf",
+  "scope": "C1 target-field comparison only",
+  "records": [
+    {
+      "move": "DoubleSlap",
+      "path": "res/moves/double_slap/data.json",
+      "target": {
+        "power": 20,
+        "accuracy": 90
+      },
+      "actual": {
+        "power": 20,
+        "accuracy": 90
+      },
+      "mismatches": []
+    },
+    {
+      "move": "Barrage",
+      "path": "res/moves/barrage/data.json",
+      "target": {
+        "power": 20,
+        "accuracy": 90
+      },
+      "actual": {
+        "power": 20,
+        "accuracy": 90
+      },
+      "mismatches": []
+    },
+    {
+      "move": "Fury Swipes",
+      "path": "res/moves/fury_swipes/data.json",
+      "target": {
+        "power": 20,
+        "accuracy": 90
+      },
+      "actual": {
+        "power": 20,
+        "accuracy": 90
+      },
+      "mismatches": []
+    },
+    {
+      "move": "Comet Punch",
+      "path": "res/moves/comet_punch/data.json",
+      "target": {
+        "power": 20,
+        "accuracy": 90
+      },
+      "actual": {
+        "power": 20,
+        "accuracy": 90
+      },
+      "mismatches": []
+    },
+    {
+      "move": "Slam",
+      "path": "res/moves/slam/data.json",
+      "target": {
+        "power": 85,
+        "accuracy": 95
+      },
+      "actual": {
+        "power": 85,
+        "accuracy": 95
+      },
+      "mismatches": []
+    },
+    {
+      "move": "Take Down",
+      "path": "res/moves/take_down/data.json",
+      "target": {
+        "power": 100,
+        "accuracy": 95
+      },
+      "actual": {
+        "power": 100,
+        "accuracy": 95
+      },
+      "mismatches": []
+    },
+    {
+      "move": "Fury Attack",
+      "path": "res/moves/fury_attack/data.json",
+      "target": {
+        "power": 20,
+        "accuracy": 90
+      },
+      "actual": {
+        "power": 20,
+        "accuracy": 90
+      },
+      "mismatches": []
+    },
+    {
+      "move": "Bubble",
+      "path": "res/moves/bubble/data.json",
+      "target": {
+        "power": 30
+      },
+      "actual": {
+        "power": 30
+      },
+      "mismatches": []
+    },
+    {
+      "move": "Smog",
+      "path": "res/moves/smog/data.json",
+      "target": {
+        "power": 30,
+        "accuracy": 90
+      },
+      "actual": {
+        "power": 30,
+        "accuracy": 90
+      },
+      "mismatches": []
+    },
+    {
+      "move": "Air Cutter",
+      "path": "res/moves/air_cutter/data.json",
+      "target": {
+        "power": 60,
+        "accuracy": 100
+      },
+      "actual": {
+        "power": 60,
+        "accuracy": 100
+      },
+      "mismatches": []
+    },
+    {
+      "move": "Twister",
+      "path": "res/moves/twister/data.json",
+      "target": {
+        "power": 50
+      },
+      "actual": {
+        "power": 50
+      },
+      "mismatches": []
+    },
+    {
+      "move": "Bone Club",
+      "path": "res/moves/bone_club/data.json",
+      "target": {
+        "power": 70,
+        "accuracy": 95
+      },
+      "actual": {
+        "power": 70,
+        "accuracy": 95
+      },
+      "mismatches": []
+    },
+    {
+      "move": "Steel Wing",
+      "path": "res/moves/steel_wing/data.json",
+      "target": {
+        "power": 75,
+        "accuracy": 95
+      },
+      "actual": {
+        "power": 75,
+        "accuracy": 95
+      },
+      "mismatches": []
+    },
+    {
+      "move": "Razor Wind",
+      "path": "res/moves/razor_wind/data.json",
+      "target": {
+        "effect_type": "BATTLE_EFFECT_HIGH_CRITICAL"
+      },
+      "actual": {
+        "effect_type": "BATTLE_EFFECT_HIGH_CRITICAL"
+      },
+      "mismatches": []
+    },
+    {
+      "move": "Skull Bash",
+      "path": "res/moves/skull_bash/data.json",
+      "target": {
+        "power": 120
+      },
+      "actual": {
+        "power": 120
+      },
+      "mismatches": []
+    },
+    {
+      "move": "Bounce",
+      "path": "res/moves/bounce/data.json",
+      "target": {
+        "accuracy": 95,
+        "pp": 10
+      },
+      "actual": {
+        "accuracy": 95,
+        "pp": 10
+      },
+      "mismatches": []
+    }
+  ]
+}
